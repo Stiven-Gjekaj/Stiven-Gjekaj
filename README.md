@@ -33,7 +33,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/Stiven-Gjekaj/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
-- **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Deterministic remake of Azgaar's Fantasy Map Generator that makes print-ready SVG maps from a JSON config, with pinned places that never move and a town map for each one · `Rust` `v2.2.1`
 - **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Open-source tool that aims to keep a machine's electrical schematic and PLC program in one project, linked through one shared signal list, built on OpenPLC Editor · `TypeScript` `PLC` `IEC 61131-3`
 
 ## 🛠️ Selected Work
@@ -53,6 +52,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **💎 [chrysoberyl](https://github.com/Stiven-Gjekaj/chrysoberyl)** · GPU structural diff for images, video, PDF, SVG, and 3D meshes that reports what changed, with the same verdict on every machine · `Rust` `wgpu` `v1.0`
 - **🪵 [hartwood](https://github.com/Stiven-Gjekaj/Hartwood)** · RISC-V (RV64GC) emulator that boots Linux in a terminal and in the browser, with no JIT and no unsafe code · `Rust` `RISC-V` `v1.0`
 - **🧂 [Saltworks](https://github.com/Stiven-Gjekaj/saltworks)** · Nine mods for Claude Code: two dithered themes, guards for commits, pushes, and deletes, a style linter, and status bands · `TypeScript` `Claude Code`
+- **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Deterministic remake of Azgaar's Fantasy Map Generator that makes print-ready SVG maps from a JSON config, with pinned places that never move and a town map for each one · `Rust` `v2.2.1`
 
 ### Local AI & ML
 
