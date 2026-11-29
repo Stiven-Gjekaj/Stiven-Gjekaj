@@ -33,7 +33,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/Stiven-Gjekaj/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
-- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Open-source tool that aims to keep a machine's electrical schematic and PLC program in one project, linked through one shared signal list, built on OpenPLC Editor · `TypeScript` `PLC` `IEC 61131-3`
+- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Open-source tool that aims to keep a machine's electrical schematic and PLC program in one project, linked through one shared signal list, built on OpenPLC Editor · `TypeScript` `PLC` `IEC 61131-3` `v0.1`
 
 ## 🛠️ Selected Work
 
