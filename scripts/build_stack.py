@@ -399,7 +399,18 @@ def sidestore():
 
 
 # Single icons for the header, written to assets/icons/.
-HEADER = {"kofi": kofi, "cydia": cydia, "sidestore": sidestore}  # youtube() is kept above if you want it back
+def upwork():
+    # Upwork's own "up" mark (Simple Icons) in white on its brand green, like its app icon.
+    return glyph_tile("upwork", "#14A800")
+
+
+def fiverr():
+    # Fiverr's own wordmark (Simple Icons) in white on its brand green, a little
+    # larger than the other glyphs so the letters read at 48px.
+    return glyph_tile("fiverr", "#1DBF73", scale=9.0)
+
+
+HEADER = {"kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
 
 
 def row(names):

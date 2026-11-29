@@ -18,6 +18,12 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 <a href="https://www.linkedin.com/in/stivengjekaj">
 <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
 </a>
+<a href="https://www.upwork.com/freelancers/~01691a3b5f45fe3e65">
+<img src="assets/icons/upwork.svg" alt="Upwork"/>
+</a>
+<a href="https://www.fiverr.com/stivenngj">
+<img src="assets/icons/fiverr.svg" alt="Fiverr"/>
+</a>
 <a href="https://ko-fi.com/stivengjekaj">
 <img src="assets/icons/kofi.svg" alt="Ko-fi"/>
 </a>
