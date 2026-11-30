@@ -100,7 +100,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 <img src="assets/stack/apps.svg" alt="WebAssembly, Slint, SwiftUI, Jetpack Compose, FFmpeg, wgpu" />
 
-**Data & Infrastructure**
+**Tools**
 
 <img src="assets/stack/data.svg" alt="SQLite, Theos, GitHub Actions" />
 
