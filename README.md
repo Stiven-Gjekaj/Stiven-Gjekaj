@@ -76,7 +76,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **🌸 [Moekoma](https://github.com/Stiven-Gjekaj/Moekoma)** · Android version of Asabunko for phones, tablets, and e-ink readers such as the Onyx Boox · `Kotlin` `Compose` `v2.1`
 - **📼 [ZettaLite](https://github.com/Stiven-Gjekaj/ZettaLite)** · ZettaStream for a jailbroken iPhone 4S on iOS 6, with Stremio addons, IPTV, and FFmpeg on the phone · `Objective-C` `iOS 6` `v1.1.0`
 - **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `v1.2.0`
-- **🎵 [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet)** · Gapless music player for a jailbroken iPhone 4S on iOS 6, modern look but light on the A5 · `Objective-C` `iOS 6` `v1.0.2`
+- **🎵 [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet)** · Gapless music player for a jailbroken iPhone 4S on iOS 6 that also plays FLAC and Opus, modern look but light on the A5 · `Objective-C` `iOS 6` `v1.0.2`
 - **🐕 [TuneHound](https://github.com/Stiven-Gjekaj/TuneHound)** · Paste a music link and it finds the song, downloads it, and tags the mp3 · `Python` `yt-dlp` `v1.1.1`
 - **🎥 [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX)** · Streams a jailbroken iPhone 4S screen to OBS with hardware H.264 over USB or Wi-Fi · `Objective-C` `H.264` `v1.0`
 
