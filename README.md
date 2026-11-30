@@ -102,7 +102,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 **Tools**
 
-<img src="assets/stack/data.svg" alt="SQLite, Theos, GitHub Actions" />
+<img src="assets/stack/data.svg" alt="SQLite, Docker, Theos, GitHub Actions" />
 
 **Platforms**
 

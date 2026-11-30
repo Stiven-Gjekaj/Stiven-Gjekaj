@@ -31,7 +31,7 @@ SRC = Path(__file__).resolve().parent.parent / "assets" / "icons" / "src"  # ven
 ROWS = {
     "languages": ["rust", "python", "c", "objc", "swift", "ts", "kotlin", "go"],
     "apps": ["wasm", "slint", "swiftui", "compose", "ffmpeg", "wgpu"],
-    "data": ["sqlite", "theos", "githubactions"],
+    "data": ["sqlite", "docker", "theos", "githubactions"],
     "platforms": ["windows", "apple", "linux", "android", "riscv"],
 }
 # Only tech that several projects use, or that a big project is built on, gets a
