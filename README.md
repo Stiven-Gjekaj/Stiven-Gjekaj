@@ -47,7 +47,8 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 - **🔥 [Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and hash-verifies bootable USB drives, from Linux images to real Windows installers, with a CLI and a desktop app on Windows, macOS, and Linux · `Rust` `CLI` `Slint` `v3.4.1`
 - **🔤 [MiruScriptX](https://github.com/Stiven-Gjekaj/MiruScriptX)** · Minimalist, dynamically typed scripting language compiled to bytecode and run on a stack VM · `Rust` `Bytecode VM` `v2.1`
-- **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three, plus [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), short scripts for niche one-off fixes · `Rust` `CLI` `v1.0`
+- **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three · `Rust` `CLI` `v1.0`
+  - Sibling: [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), short scripts for niche one-off fixes
 - **🎓 [Polytechnium](https://github.com/Stiven-Gjekaj/polytechnium)** · iPhone and iPad app for UPT students that reads the faculty timetable PDF and tracks grades, exams, and deadlines · `Swift` `SwiftUI` `v2.0.1`
 - **💽 [OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Disk health reader with a CLI and a desktop app that also tests, formats, and erases drives · `Rust` `Slint` `v1.1`
 - **🔓 [DeForm6](https://github.com/Stiven-Gjekaj/DeForm6)** · Rebuilds a VB6 project's forms and controls from the binary, every fact traced to a byte · `Rust` `VB6` `v5.0.1`
@@ -60,8 +61,10 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 ### Media & Streaming
 
-- **🎬 [ZettaStream](https://github.com/Stiven-Gjekaj/ZettaStream)** · Anime, movies, series, and live TV from your Stremio addons and IPTV playlists, on Android TV and phones, on [iPhone and iPad](https://github.com/Stiven-Gjekaj/ZettaStreamIOS), on [Windows, macOS, and Linux](https://github.com/Stiven-Gjekaj/ZettaDesktop), and on a [jailbroken iPhone 4S](https://github.com/Stiven-Gjekaj/ZettaLite) · `Kotlin` `Swift` `Objective-C` `v1.7.0`
-- **🌅 [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Manga, comic, and light novel reader for your files and community sources, on iPhone and iPad, and as [Moekoma](https://github.com/Stiven-Gjekaj/Moekoma) on Android and e-ink readers · `Swift` `Kotlin` `v3.0.0`
+- **🎬 [ZettaStream](https://github.com/Stiven-Gjekaj/ZettaStream)** · Anime, movies, series, and live TV from your Stremio addons and IPTV playlists · `Kotlin` `Swift` `Objective-C` `v1.7.0`
+  - Also on [iPhone & iPad](https://github.com/Stiven-Gjekaj/ZettaStreamIOS) · [Windows, macOS & Linux](https://github.com/Stiven-Gjekaj/ZettaDesktop) · [iPhone 4S on iOS 6](https://github.com/Stiven-Gjekaj/ZettaLite)
+- **🌅 [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Manga, comic, and light novel reader for your files and community sources · `Swift` `Kotlin` `v3.0.0`
+  - Also on Android and e-ink readers as [Moekoma](https://github.com/Stiven-Gjekaj/Moekoma)
 - **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `v1.2.0`
 - **🎵 [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet)** · Gapless music player for a jailbroken iPhone 4S on iOS 6 that also plays FLAC and Opus, modern look but light on the A5 · `Objective-C` `iOS 6` `v1.0.2`
 - **🎥 [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX)** · Streams a jailbroken iPhone 4S screen to OBS with hardware H.264 over USB or Wi-Fi · `Objective-C` `H.264` `v1.0`
