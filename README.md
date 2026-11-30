@@ -8,7 +8,7 @@
 
 **Electronics Engineering student @ UPT** who likes doing the hard part by hand.
 
-I build the tools I wish existed: disk and file utilities, decompilers, emulators, new runtimes for old games, and apps that keep old hardware useful. Most of it runs offline, ships one build for every OS, and needs **no server and no account**. I like file formats nobody documented, hardware everyone gave up on, and making the same code feel native on Windows, macOS, Linux, Android, and iOS. I also send fixes upstream to projects like Zed and Tauri, and away from the keyboard I write fiction and tabletop RPG books.
+I build the tools I wish existed: disk and file utilities, decompilers, emulators, new runtimes for old games, and apps that keep old hardware useful. Most of it runs offline, ships one build for every OS, and needs **no server and no account**. I like file formats nobody documented, hardware everyone gave up on, and making the same code feel native on Windows, macOS, Linux, Android, and iOS. I also send fixes upstream to projects like Zed and Tauri.
 
 <br>
 
@@ -69,11 +69,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **🎵 [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet)** · Gapless music player for a jailbroken iPhone 4S on iOS 6 that also plays FLAC and Opus, modern look but light on the A5 · `Objective-C` `iOS 6` `v1.0.2`
 - **🎥 [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX)** · Streams a jailbroken iPhone 4S screen to OBS with hardware H.264 over USB or Wi-Fi · `Objective-C` `H.264` `v1.0`
 
-## 📖 Writing
-
-- **📚 [Soultale](https://readsoultale.com)** · Serialized saga in sixteen acts across 362 chapters, the universe behind Soulbound
-- **🎲 [Dice & Destiny](https://github.com/Stiven-Gjekaj/dice-and-destiny)** · Two-book tabletop RPG for fifth edition (2024): the free SRD 5.2 rules plus thousands of original classes, monsters, spells, and items · `5e` `SRD 5.2` `Edition 2`
-
 ## 🤝 Open Source Contributions
 
 - **🦀 [Tauri](https://github.com/tauri-apps/tauri)** · Framework for small, fast desktop and mobile apps with a web frontend · `Rust`
@@ -89,7 +84,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 ## 🏢 Organizations
 
 - **🤝 [Code Charity](https://github.com/code-charity)** · Open-source collective building browser extensions and crowd-sourced web fixes for 850k+ users
-- **📄 [Paper Trail Development](https://github.com/ThePaperTrailTeam)** · Indie game studio where my games live: iPhone 4S demakes, a Minecraft Beta client, a roguelike, and more
+- **📄 [Paper Trail Development](https://github.com/ThePaperTrailTeam)** · Indie game studio where my games and writing live: iPhone 4S demakes, a Minecraft Beta client, a roguelike, a fantasy saga, a tabletop RPG, and more
 
 ## ⚡ The Tech Stack
 
