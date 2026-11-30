@@ -30,8 +30,8 @@ SRC = Path(__file__).resolve().parent.parent / "assets" / "icons" / "src"  # ven
 # or one of the custom tiles defined further down.
 ROWS = {
     "languages": ["rust", "python", "c", "objc", "swift", "ts", "kotlin", "go"],
-    "apps": ["react", "wasm", "slint", "swiftui", "compose", "ffmpeg", "wgpu"],
-    "data": ["sqlite", "postgres", "docker", "theos", "githubactions"],
+    "apps": ["wasm", "slint", "swiftui", "compose", "ffmpeg", "wgpu"],
+    "data": ["sqlite", "theos", "githubactions"],
     "platforms": ["windows", "apple", "linux", "android", "riscv"],
 }
 # Only tech that several projects use, or that a big project is built on, gets a

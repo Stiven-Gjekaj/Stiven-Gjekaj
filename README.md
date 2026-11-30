@@ -98,11 +98,11 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 **Apps & Web**
 
-<img src="assets/stack/apps.svg" alt="React, WebAssembly, Slint, SwiftUI, Jetpack Compose, FFmpeg, wgpu" />
+<img src="assets/stack/apps.svg" alt="WebAssembly, Slint, SwiftUI, Jetpack Compose, FFmpeg, wgpu" />
 
 **Data & Infrastructure**
 
-<img src="assets/stack/data.svg" alt="SQLite, PostgreSQL, Docker, Theos, GitHub Actions" />
+<img src="assets/stack/data.svg" alt="SQLite, Theos, GitHub Actions" />
 
 **Platforms**
 
