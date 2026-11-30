@@ -39,45 +39,31 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/Stiven-Gjekaj/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
-- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Open-source tool that aims to keep a machine's electrical schematic and PLC program in one project, linked through one shared signal list, built on OpenPLC Editor · `TypeScript` `PLC` `IEC 61131-3` `v0.1`
+- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Open-source tool that aims to keep a machine's electrical schematic and PLC program in one project, linked through one shared signal list, built on OpenPLC Editor · `TypeScript` `PLC` `IEC 61131-3` `v0.2`
 
 ## 🛠️ Selected Work
 
 ### Tools & Systems
 
 - **🔥 [Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and hash-verifies bootable USB drives, from Linux images to real Windows installers, with a CLI and a desktop app on Windows, macOS, and Linux · `Rust` `CLI` `Slint` `v3.4.1`
-- **📡 [GoQuorra](https://github.com/Stiven-Gjekaj/GoQuorra)** · Background job queue with crash-safe leasing and at-least-once delivery · `Go` `gRPC` `PostgreSQL` `Prometheus`
-- **🔧 [BitSmith](https://github.com/Stiven-Gjekaj/bitsmith)** · Browser-only file tools with no upload, account, or server · `TypeScript` `React` `WebAssembly`
 - **🔤 [MiruScriptX](https://github.com/Stiven-Gjekaj/MiruScriptX)** · Minimalist, dynamically typed scripting language compiled to bytecode and run on a stack VM · `Rust` `Bytecode VM` `v2.1`
-- **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three · `Rust` `CLI` `v1.0`
-- **🧷 [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities)** · Sibling of AllTheTools: short, tested, safe-to-rerun scripts for niche fixes, like setting up SSH for GitHub on a new machine · `Shell` `PowerShell` `v2026.11.1`
+- **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three, plus [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), short scripts for niche one-off fixes · `Rust` `CLI` `v1.0`
 - **🎓 [Polytechnium](https://github.com/Stiven-Gjekaj/polytechnium)** · iPhone and iPad app for UPT students that reads the faculty timetable PDF and tracks grades, exams, and deadlines · `Swift` `SwiftUI` `v2.0.1`
 - **💽 [OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Disk health reader with a CLI and a desktop app that also tests, formats, and erases drives · `Rust` `Slint` `v1.1`
 - **🔓 [DeForm6](https://github.com/Stiven-Gjekaj/DeForm6)** · Rebuilds a VB6 project's forms and controls from the binary, every fact traced to a byte · `Rust` `VB6` `v5.0.1`
 - **🌭 [HotDogStand](https://github.com/Stiven-Gjekaj/HotDogStand)** · Local ticket manager with a Windows 7 look, kept in one SQLite file · `Rust` `Slint` `v1.0`
 - **💎 [chrysoberyl](https://github.com/Stiven-Gjekaj/chrysoberyl)** · GPU structural diff for images, video, PDF, SVG, and 3D meshes that reports what changed, with the same verdict on every machine · `Rust` `wgpu` `v1.0`
 - **🪵 [hartwood](https://github.com/Stiven-Gjekaj/Hartwood)** · RISC-V (RV64GC) emulator that boots Linux in a terminal and in the browser, with no JIT and no unsafe code · `Rust` `RISC-V` `v1.0`
-- **🧂 [Saltworks](https://github.com/Stiven-Gjekaj/saltworks)** · Nine mods for Claude Code: two dithered themes, guards for commits, pushes, and deletes, a style linter, and status bands · `TypeScript` `Claude Code`
 - **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Deterministic remake of Azgaar's Fantasy Map Generator that makes print-ready SVG maps from a JSON config, with pinned places that never move and a town map for each one · `Rust` `v2.2.1`
-
-### Local AI & ML
-
 - **🎭 [mimikr](https://github.com/Stiven-Gjekaj/mimikr)** · Local chatbot that writes like someone you know, built from a chat transcript · `Python` `Local LLM` `v1.1`
 - **🎙️ [Stenos](https://github.com/Stiven-Gjekaj/stenos)** · Discord bot recording per-speaker voice transcripts with fully local Whisper inference · `Python` `Whisper` `v0.2.0.3`
-- **📗 [OpenBook](https://github.com/Stiven-Gjekaj/OpenBook)** · EPUB to audiobook with a voice per character · `Python` `ChatterBox`
-- **🧠 [RewardEnforcedLearning](https://github.com/Stiven-Gjekaj/RewardEnforcedLearning)** · Dependency-free RL workbench in the terminal, with 25 environments and 43 agents written from scratch · `Python` `RL`
 
 ### Media & Streaming
 
-- **🎬 [ZettaStream](https://github.com/Stiven-Gjekaj/ZettaStream)** · Anime, movies, series, and live TV on Android TV and phones, from your Stremio addons and IPTV playlists · `Kotlin` `Android TV` `v1.7.0`
-- **📲 [ZettaStream for iOS](https://github.com/Stiven-Gjekaj/ZettaStreamIOS)** · iPhone and iPad version of ZettaStream that plays your Stremio addons and IPTV playlists · `Swift` `SwiftUI` `v1.1.0`
-- **🖥️ [ZettaStream Desktop](https://github.com/Stiven-Gjekaj/ZettaDesktop)** · Windows, macOS, and Linux version of ZettaStream that plays your Stremio addons and IPTV playlists · `Kotlin` `Compose` `v1.1`
-- **🌅 [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Manga, comic, and light novel reader for iPhone and iPad that reads your files and community sources · `Swift` `SwiftUI` `v3.0.0`
-- **🌸 [Moekoma](https://github.com/Stiven-Gjekaj/Moekoma)** · Android version of Asabunko for phones, tablets, and e-ink readers such as the Onyx Boox · `Kotlin` `Compose` `v2.1`
-- **📼 [ZettaLite](https://github.com/Stiven-Gjekaj/ZettaLite)** · ZettaStream for a jailbroken iPhone 4S on iOS 6, with Stremio addons, IPTV, and FFmpeg on the phone · `Objective-C` `iOS 6` `v1.1.0`
+- **🎬 [ZettaStream](https://github.com/Stiven-Gjekaj/ZettaStream)** · Anime, movies, series, and live TV from your Stremio addons and IPTV playlists, on Android TV and phones, on [iPhone and iPad](https://github.com/Stiven-Gjekaj/ZettaStreamIOS), on [Windows, macOS, and Linux](https://github.com/Stiven-Gjekaj/ZettaDesktop), and on a [jailbroken iPhone 4S](https://github.com/Stiven-Gjekaj/ZettaLite) · `Kotlin` `Swift` `Objective-C` `v1.7.0`
+- **🌅 [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Manga, comic, and light novel reader for your files and community sources, on iPhone and iPad, and as [Moekoma](https://github.com/Stiven-Gjekaj/Moekoma) on Android and e-ink readers · `Swift` `Kotlin` `v3.0.0`
 - **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `v1.2.0`
 - **🎵 [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet)** · Gapless music player for a jailbroken iPhone 4S on iOS 6 that also plays FLAC and Opus, modern look but light on the A5 · `Objective-C` `iOS 6` `v1.0.2`
-- **🐕 [TuneHound](https://github.com/Stiven-Gjekaj/TuneHound)** · Paste a music link and it finds the song, downloads it, and tags the mp3 · `Python` `yt-dlp` `v1.1.1`
 - **🎥 [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX)** · Streams a jailbroken iPhone 4S screen to OBS with hardware H.264 over USB or Wi-Fi · `Objective-C` `H.264` `v1.0`
 
 ## 📖 Writing
@@ -96,8 +82,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **📚 [Alexandrie](https://github.com/Smaug6739/Alexandrie)** · Open-source offline-first knowledge management platform · `Vue` `TypeScript` `Go`
 - **🔮 [Ante](https://github.com/jfecher/ante)** · Low-level functional language exploring safe shared mutability · `Rust` `LLVM`
 - **🦴 [mandible](https://github.com/AS-FOSS/mandible)** · TUI manual browser for every command-line tool on your machine · `Rust` `TUI`
-- **✏️ [noddle-draw](https://github.com/noddle-dev/noddle-draw)** · Account-free real-time collaborative diagram board with AI co-editor · `TypeScript` `React` `FastAPI`
-- **🌍 [DeltaGrid](https://github.com/AshayK003/DeltaGrid)** · Climate dashboard tracking Paris Agreement progress across 200+ countries · `Python` `Streamlit` `Plotly`
 
 ## 🏢 Organizations
 
