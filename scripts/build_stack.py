@@ -41,9 +41,9 @@ ROWS = {
 # They are written to assets/papertrail/, and that README links to them here.
 STUDIO_OUT = OUT.parent / "papertrail"
 STUDIO_ROWS = {
-    "engines": ["unity", "godot", "opengles", "sdl"],
-    "languages": ["cs", "c", "cpp", "objc", "rust", "lua"],
-    "tools": ["blender", "git", "trello", "xcode", "theos"],
+    "engines": ["unity", "godot", "fabric", "opengles", "sdl"],
+    "languages": ["cs", "c", "cpp", "objc", "java", "rust", "lua"],
+    "tools": ["blender", "git", "gradle", "trello", "xcode", "theos"],
 }
 
 DARK = "#242938"  # the dark tile colour skillicons uses
