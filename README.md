@@ -78,6 +78,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **📺 [ImprovedTube](https://github.com/code-charity/youtube)** · YouTube extension with 350+ tweaks for playback, UI, and discovery · `JavaScript` `CSS`
 - **📚 [Alexandrie](https://github.com/Smaug6739/Alexandrie)** · Open-source offline-first knowledge management platform · `Vue` `TypeScript` `Go`
 - **🔮 [Ante](https://github.com/jfecher/ante)** · Low-level functional language exploring safe shared mutability · `Rust` `LLVM`
+- **💾 [DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** · Modern continuation of the DOSBox emulator for running DOS games and software · `C++`
 - **🦴 [mandible](https://github.com/AS-FOSS/mandible)** · TUI manual browser for every command-line tool on your machine · `Rust` `TUI`
 - **🎮 [SharpEmu](https://github.com/sharpemu/sharpemu-mac)** · Experimental PlayStation 5 emulator for Mac · `C#` `Metal`
 
