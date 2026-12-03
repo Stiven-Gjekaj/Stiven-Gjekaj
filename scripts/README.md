@@ -29,11 +29,11 @@ body. Run it by hand from **Actions > Sync versions > Run workflow**.
 python3 scripts/build_stack.py
 ```
 
-- Builds the tech stack rows in `assets/stack/` and the header icons in
-  `assets/icons/`.
-- `ROWS` at the top of the script sets which icons each row holds. The README
-  shows the rows as one wall of icons with no labels, so keep related tiles in
-  the same row. A skill does not need a featured project to be on the wall.
+- Builds the tech stack wall in `assets/stack/wall.svg` and the header icons
+  in `assets/icons/`.
+- `COLUMNS` at the top of the script sets the wall: columns of four related
+  tiles, side by side, with no labels. A skill does not need a featured
+  project to be on the wall.
 - Also builds the Engines & Tools rows of the Paper Trail Development README
   in `assets/papertrail/`, from `STUDIO_ROWS`. That README links to them here,
   so a rebuild updates it too.
@@ -41,5 +41,5 @@ python3 scripts/build_stack.py
   neither has are kept in `assets/icons/src/`, with the source of each one in
   a comment next to the function that draws it.
 
-Run it after changing `ROWS` or a logo, then commit the files it writes and
+Run it after changing `COLUMNS` or a logo, then commit the files it writes and
 update the alt text of the matching row in the profile README.

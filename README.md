@@ -83,10 +83,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 <div align="center">
 
-<img src="assets/stack/languages.svg" alt="Rust, Python, C, C++, Objective-C, Swift, TypeScript, Kotlin, Go, Lua, Bash" /><br>
-<img src="assets/stack/apps.svg" alt="React, WebAssembly, Slint, SwiftUI, Jetpack Compose, FFmpeg, wgpu" /><br>
-<img src="assets/stack/data.svg" alt="SQLite, Redis, Docker, Theos, GitHub Actions" /><br>
-<img src="assets/stack/platforms.svg" alt="Windows, Apple, Linux, Android, RISC-V" />
+<img src="assets/stack/wall.svg" alt="Rust, Slint, wgpu, WebAssembly, C, C++, Lua, RISC-V, Swift, SwiftUI, Objective-C, Theos, Kotlin, Jetpack Compose, Android, FFmpeg, Python, TypeScript, React, Go, SQLite, Redis, Docker, GitHub Actions, Windows, Apple, Linux, Bash" />
 
 </div>
 

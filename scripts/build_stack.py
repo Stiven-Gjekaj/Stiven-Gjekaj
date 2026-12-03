@@ -1,7 +1,7 @@
-"""Build the tech stack icon rows in assets/stack/, and the Engines & Tools
+"""Build the tech stack icon wall in assets/stack/, and the Engines & Tools
 rows of the Paper Trail Development README in assets/papertrail/.
 
-Each row is one SVG in the style of skillicons.dev: 256px rounded tiles,
+Each image is one SVG in the style of skillicons.dev: 256px rounded tiles,
 shown at 48px, 300 units apart. Icons skillicons does not have are drawn
 here in the same style.
 
@@ -9,7 +9,7 @@ Usage, from the repository root:
 
     python3 scripts/build_stack.py
 
-Edit ROWS below to change the stack, then commit the files in assets/stack/.
+Edit COLUMNS below to change the stack, then commit the files in assets/stack/.
 Only the Python standard library is needed. It downloads icons from
 skillicons.dev and cdn.simpleicons.org, and reads the vendored logos in
 assets/icons/src/.
@@ -28,15 +28,18 @@ SRC = Path(__file__).resolve().parent.parent / "assets" / "icons" / "src"  # ven
 
 # Each row: file name -> icons, left to right. Names are skillicons ids,
 # or one of the custom tiles defined further down.
-ROWS = {
-    "languages": ["rust", "python", "c", "cpp", "objc", "swift", "ts", "kotlin", "go", "lua", "bash"],
-    "apps": ["react", "wasm", "slint", "swiftui", "compose", "ffmpeg", "wgpu"],
-    "data": ["sqlite", "redis", "docker", "theos", "githubactions"],
-    "platforms": ["windows", "apple", "linux", "android", "riscv"],
+# The tech stack is one wall of icons: columns of four related tiles, side by
+# side, with no labels. A skill needs no featured project to be here. The other
+# tiles stay defined below, so one can move into a column.
+COLUMNS = {
+    "rust": ["rust", "slint", "wgpu", "wasm"],
+    "c": ["c", "cpp", "lua", "riscv"],
+    "apple": ["swift", "swiftui", "objc", "theos"],
+    "android": ["kotlin", "compose", "android", "ffmpeg"],
+    "general": ["python", "ts", "react", "go"],
+    "backend": ["sqlite", "redis", "docker", "githubactions"],
+    "platforms": ["windows", "apple", "linux", "bash"],
 }
-# The README shows these rows as one wall of icons with no labels, so keep
-# related tiles in the same row. A skill needs no featured project to be here.
-# The other tiles stay defined below, so one can move into a row.
 
 # The Engines & Tools rows of the Paper Trail Development profile README.
 # They are written to assets/papertrail/, and that README links to them here.
@@ -414,24 +417,36 @@ def fiverr():
 HEADER = {"kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
 
 
-def row(names, gap=0):
-    """One row of tiles. `gap` adds empty space under the row, in tile units,
-    so stacked rows keep the same spacing as the tiles in a row (44)."""
-    vw = len(names) * 300 - 44
-    vh = 256 + gap
+def tile_of(name):
+    return CUSTOM[name]() if name in CUSTOM else skillicon(name)
+
+
+def wall(columns):
+    """Columns of tiles side by side, 300 units apart both ways, as one SVG."""
+    tall = max(len(c) for c in columns)
+    vw, vh = len(columns) * 300 - 44, tall * 300 - 44
     parts = "".join(
-        f'<g transform="translate({i * 300}, 0)">{CUSTOM[n]() if n in CUSTOM else skillicon(n)}</g>'
-        for i, n in enumerate(names))
+        f'<g transform="translate({i * 300}, {j * 300})">{tile_of(n)}</g>'
+        for i, col in enumerate(columns) for j, n in enumerate(col))
     return (f'<svg width="{vw * 48 / 256:g}" height="{vh * 48 / 256:g}" viewBox="0 0 {vw} {vh}" fill="none" '
+            'xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
+            f'version="1.1">{parts}</svg>')
+
+
+def row(names):
+    vw = len(names) * 300 - 44
+    parts = "".join(
+        f'<g transform="translate({i * 300}, 0)">{tile_of(n)}</g>'
+        for i, n in enumerate(names))
+    return (f'<svg width="{vw * 48 / 256:g}" height="48" viewBox="0 0 {vw} 256" fill="none" '
             'xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
             f'version="1.1">{parts}</svg>')
 
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    for key, names in ROWS.items():
-        (OUT / f"{key}.svg").write_text(row(names, gap=44 if key != list(ROWS)[-1] else 0))
-        print(f"assets/stack/{key}.svg: {', '.join(names)}")
+    (OUT / "wall.svg").write_text(wall(list(COLUMNS.values())))
+    print("assets/stack/wall.svg: " + " | ".join(", ".join(c) for c in COLUMNS.values()))
     STUDIO_OUT.mkdir(parents=True, exist_ok=True)
     for key, names in STUDIO_ROWS.items():
         (STUDIO_OUT / f"{key}.svg").write_text(row(names))
