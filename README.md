@@ -85,7 +85,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 ## 🏢 Organizations
 
 - **🤝 [Code Charity](https://github.com/code-charity)** · Open-source collective building browser extensions and crowd-sourced web fixes for 850k+ users
-- **📄 [Paper Trail Development](https://github.com/ThePaperTrailTeam)** · Indie game studio where my games and writing live: iPhone 4S demakes, a Minecraft Beta client, a roguelike, a fantasy saga, a tabletop RPG, and more
+- **📄 [Paper Trail Development](https://github.com/ThePaperTrailTeam)** · Founder and developer of an indie studio making games, mods, and stories
 
 ## ⚡ The Tech Stack
 
