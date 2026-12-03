@@ -58,6 +58,8 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `v1.2.0`
   - Also for the iPhone 4S: [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet), a gapless music player with FLAC and Opus · [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX), hardware H.264 screen streaming to OBS
 
+**[Explore more projects ➜](https://github.com/Stiven-Gjekaj?tab=repositories)**
+
 ## 🤝 Open Source Contributions
 
 - **🦀 [Tauri](https://github.com/tauri-apps/tauri)** · Framework for small, fast desktop and mobile apps with a web frontend · `Rust`
