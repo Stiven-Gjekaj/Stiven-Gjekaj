@@ -421,12 +421,13 @@ def tile_of(name):
     return CUSTOM[name]() if name in CUSTOM else skillicon(name)
 
 
-def wall(columns):
-    """Columns of tiles side by side, 300 units apart both ways, as one SVG."""
+def wall(columns, step_x=400):
+    """Columns of tiles as one SVG: 300 units apart down a column, and `step_x`
+    apart across, so the gap between columns is wider than inside one."""
     tall = max(len(c) for c in columns)
-    vw, vh = len(columns) * 300 - 44, tall * 300 - 44
+    vw, vh = (len(columns) - 1) * step_x + 256, tall * 300 - 44
     parts = "".join(
-        f'<g transform="translate({i * 300}, {j * 300})">{tile_of(n)}</g>'
+        f'<g transform="translate({i * step_x}, {j * 300})">{tile_of(n)}</g>'
         for i, col in enumerate(columns) for j, n in enumerate(col))
     return (f'<svg width="{vw * 48 / 256:g}" height="{vh * 48 / 256:g}" viewBox="0 0 {vw} {vh}" fill="none" '
             'xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
