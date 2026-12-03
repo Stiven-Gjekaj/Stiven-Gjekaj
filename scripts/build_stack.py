@@ -41,7 +41,7 @@ ROWS = {
 # They are written to assets/papertrail/, and that README links to them here.
 STUDIO_OUT = OUT.parent / "papertrail"
 STUDIO_ROWS = {
-    "engines": ["unity", "godot", "fabric", "melonloader", "opengles", "sdl"],
+    "engines": ["unity", "godot", "fabric", "opengles", "sdl"],
     "languages": ["cs", "c", "cpp", "objc", "java", "rust", "lua"],
     "tools": ["blender", "git", "gradle", "trello", "xcode", "theos"],
 }
@@ -198,12 +198,6 @@ def minecraft():
     return tile(DARK, embedded("minecraft-grass-block.png", "png", 40, 40, 176))
 
 
-def melonloader():
-    # MelonLoader's own icon (from the MelonLoader repository), on white because
-    # its black outline would be lost on the dark tile.
-    return tile("#FFFFFF", embedded("melonloader-icon.png", "png", 28, 28, 200))
-
-
 def fabric():
     # Fabric's own logo (from fabricmc.net), pixel for pixel, on the dark tile.
     return tile(DARK, pixel_art(SRC / "fabric-logo.png", 180))
@@ -305,7 +299,6 @@ def compose():
 CUSTOM = {
     "minecraft": minecraft,
     "fabric": fabric,
-    "melonloader": melonloader,
     "android": android,
     "swiftui": swiftui,
     "compose": compose,
