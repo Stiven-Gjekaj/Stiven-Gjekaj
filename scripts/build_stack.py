@@ -29,13 +29,14 @@ SRC = Path(__file__).resolve().parent.parent / "assets" / "icons" / "src"  # ven
 # Each row: file name -> icons, left to right. Names are skillicons ids,
 # or one of the custom tiles defined further down.
 ROWS = {
-    "languages": ["rust", "python", "c", "objc", "swift", "ts", "kotlin", "go"],
-    "apps": ["wasm", "slint", "swiftui", "compose", "ffmpeg", "wgpu"],
-    "data": ["sqlite", "docker", "theos", "githubactions"],
+    "languages": ["rust", "python", "c", "cpp", "objc", "swift", "ts", "kotlin", "go", "lua", "bash"],
+    "apps": ["react", "wasm", "slint", "swiftui", "compose", "ffmpeg", "wgpu"],
+    "data": ["sqlite", "redis", "docker", "theos", "githubactions"],
     "platforms": ["windows", "apple", "linux", "android", "riscv"],
 }
-# Only tech that several projects use, or that a big project is built on, gets a
-# tile here. The other tiles stay defined below, so one can move back into a row.
+# The README shows these rows as one wall of icons with no labels, so keep
+# related tiles in the same row. A skill needs no featured project to be here.
+# The other tiles stay defined below, so one can move into a row.
 
 # The Engines & Tools rows of the Paper Trail Development profile README.
 # They are written to assets/papertrail/, and that README links to them here.
@@ -413,12 +414,15 @@ def fiverr():
 HEADER = {"kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
 
 
-def row(names):
+def row(names, gap=0):
+    """One row of tiles. `gap` adds empty space under the row, in tile units,
+    so stacked rows keep the same spacing as the tiles in a row (44)."""
     vw = len(names) * 300 - 44
+    vh = 256 + gap
     parts = "".join(
         f'<g transform="translate({i * 300}, 0)">{CUSTOM[n]() if n in CUSTOM else skillicon(n)}</g>'
         for i, n in enumerate(names))
-    return (f'<svg width="{vw * 48 / 256:g}" height="48" viewBox="0 0 {vw} 256" fill="none" '
+    return (f'<svg width="{vw * 48 / 256:g}" height="{vh * 48 / 256:g}" viewBox="0 0 {vw} {vh}" fill="none" '
             'xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
             f'version="1.1">{parts}</svg>')
 
@@ -426,7 +430,7 @@ def row(names):
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for key, names in ROWS.items():
-        (OUT / f"{key}.svg").write_text(row(names))
+        (OUT / f"{key}.svg").write_text(row(names, gap=44 if key != list(ROWS)[-1] else 0))
         print(f"assets/stack/{key}.svg: {', '.join(names)}")
     STUDIO_OUT.mkdir(parents=True, exist_ok=True)
     for key, names in STUDIO_ROWS.items():

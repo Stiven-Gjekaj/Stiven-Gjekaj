@@ -31,9 +31,9 @@ python3 scripts/build_stack.py
 
 - Builds the tech stack rows in `assets/stack/` and the header icons in
   `assets/icons/`.
-- `ROWS` at the top of the script sets which icons each row holds. A tile goes
-  in a row only when several projects use that tech, or a big project is built
-  on it.
+- `ROWS` at the top of the script sets which icons each row holds. The README
+  shows the rows as one wall of icons with no labels, so keep related tiles in
+  the same row. A skill does not need a featured project to be on the wall.
 - Also builds the Engines & Tools rows of the Paper Trail Development README
   in `assets/papertrail/`, from `STUDIO_ROWS`. That README links to them here,
   so a rebuild updates it too.
