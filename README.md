@@ -36,7 +36,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 </div>
 
-
 ## 🛠️ Selected Work
 
 - **🔥 [Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and hash-verifies bootable USB drives, from Linux images to real Windows installers, with a CLI and a desktop app on Windows, macOS, and Linux · `Rust` `CLI` `Slint` `v3.4.1`
