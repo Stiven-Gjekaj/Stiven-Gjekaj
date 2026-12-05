@@ -36,9 +36,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 </div>
 
-## 🚧 Building Right Now
-
-- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Open-source tool that aims to keep a machine's electrical schematic and PLC program in one project, linked through one shared signal list, built on OpenPLC Editor · `TypeScript` `PLC` `IEC 61131-3` `v1.0`
 
 ## 🛠️ Selected Work
 
@@ -51,6 +48,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **💎 [chrysoberyl](https://github.com/Stiven-Gjekaj/chrysoberyl)** · GPU structural diff for images, video, PDF, SVG, and 3D meshes that reports what changed, with the same verdict on every machine · `Rust` `wgpu` `v1.0`
 - **🪵 [hartwood](https://github.com/Stiven-Gjekaj/Hartwood)** · RISC-V (RV64GC) emulator that boots Linux in a terminal and in the browser, with no JIT and no unsafe code · `Rust` `RISC-V` `v1.0`
 - **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Deterministic remake of Azgaar's Fantasy Map Generator that makes print-ready SVG maps from a JSON config, with pinned places that never move and a town map for each one · `Rust` `v2.2.1`
+- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Open-source tool that aims to keep a machine's electrical schematic and PLC program in one project, linked through one shared signal list, built on OpenPLC Editor · `TypeScript` `PLC` `IEC 61131-3` `v1.0`
 - **🎬 [ZettaStream](https://github.com/Stiven-Gjekaj/ZettaStream)** · Anime, movies, series, and live TV from your Stremio addons and IPTV playlists · `Kotlin` `Swift` `Objective-C` `v1.7.0`
   - Also on [iPhone & iPad](https://github.com/Stiven-Gjekaj/ZettaStreamIOS) · [Windows, macOS & Linux](https://github.com/Stiven-Gjekaj/ZettaDesktop) · [iPhone 4S on iOS 6](https://github.com/Stiven-Gjekaj/ZettaLite)
 - **🌅 [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Manga, comic, and light novel reader for your files and community sources · `Swift` `Kotlin` `v3.0.0`
