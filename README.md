@@ -52,7 +52,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
   - Also on [iPhone & iPad](https://github.com/Stiven-Gjekaj/ZettaStreamIOS) · [Windows, macOS & Linux](https://github.com/Stiven-Gjekaj/ZettaDesktop) · [iPhone 4S on iOS 6](https://github.com/Stiven-Gjekaj/ZettaLite)
 - **🌅 [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Manga, comic, and light novel reader for your files and community sources · `Swift` `Kotlin` `GPL-3.0` `v3.0.0`
   - Also on Android and e-ink readers as [Moekoma](https://github.com/Stiven-Gjekaj/Moekoma)
-- **🗓️ [Margin](https://github.com/Stiven-Gjekaj/Margin)** · Android Markdown notes app whose calendar builds itself from the dates in your notes, in English and Albanian · `Kotlin` `Compose` `GPL-3.0` `v1.0.1`
+- **🗓️ [Margin](https://github.com/Stiven-Gjekaj/Margin)** · Android Markdown notes app whose calendar builds itself from the dates in your notes, in English and Albanian · `Kotlin` `Compose` `GPL-3.0` `v1.0.2`
 - **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `GPL-3.0` `v1.2.0`
   - Also for the iPhone 4S: [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet), a gapless music player with FLAC and Opus · [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX), hardware H.264 screen streaming to OBS
 
