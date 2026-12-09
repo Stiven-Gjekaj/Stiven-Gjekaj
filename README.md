@@ -64,6 +64,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **📝 [Zed](https://github.com/zed-industries/zed)** · High-performance, multiplayer code editor written in Rust · `Rust`
 - **🛢️ [Diesel](https://github.com/diesel-rs/diesel)** · Safe, extensible ORM and query builder for Rust · `Rust` `SQLite`
 - **🌐 [netboot.xyz](https://github.com/netbootxyz/netboot.xyz)** · Network boot menu that installs or runs dozens of operating systems over the internet · `iPXE`
+- **🕸️ [Spyder](https://github.com/spyder-ide/spyder)** · Scientific Python IDE with an editor, an IPython console, and a variable explorer · `Python` `Qt`
 - **🐹 [go-git](https://github.com/go-git/go-git)** · Highly extensible Git implementation in pure Go · `Go`
 - **📨 [FastStream](https://github.com/ag2ai/faststream)** · Python framework for services on Kafka, RabbitMQ, NATS, and Redis message brokers · `Python`
 - **📺 [ImprovedTube](https://github.com/code-charity/youtube)** · YouTube extension with 350+ tweaks for playback, UI, and discovery · `JavaScript` `CSS`
