@@ -41,7 +41,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **🔥 [Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and hash-verifies bootable USB drives, from Linux images to real Windows installers, with a CLI and a desktop app on Windows, macOS, and Linux · `Rust` `CLI` `Slint` `GPL-3.0` `v3.4.1`
 - **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three · `Rust` `CLI` `GPL-3.0` `v1.0`
   - Sibling: [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), short scripts for niche one-off fixes
-- **💽 [OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Disk health reader with a CLI and a desktop app that also tests, formats, and erases drives · `Rust` `Slint` `GPL-3.0` `v1.1`
+- **💽 [OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Disk health reader with a CLI and a desktop app that also tests, formats, and erases drives, and measures a health record for disks that report no SMART · `Rust` `Slint` `GPL-3.0` `v1.1`
 - **🔓 [DeForm6](https://github.com/Stiven-Gjekaj/DeForm6)** · Rebuilds a VB6 project's forms and controls from the binary, every fact traced to a byte · `Rust` `VB6` `GPL-3.0` `v5.0.1`
 - **💎 [chrysoberyl](https://github.com/Stiven-Gjekaj/chrysoberyl)** · Structural diff for images, animation, video, PDF, SVG, and 3D meshes that reports what changed, rasterized on the CPU so the verdict is the same on every machine · `Rust` `wgpu` `GPL-3.0` `v1.0`
 - **🪵 [hartwood](https://github.com/Stiven-Gjekaj/Hartwood)** · RISC-V (RV64GC) emulator that boots Linux in a terminal and in the browser, with no JIT and no unsafe code · `Rust` `RISC-V` `GPL-3.0` `v1.0`
