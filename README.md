@@ -8,7 +8,7 @@
 
 **Electronics Engineering student @ UPT** who likes doing the hard part by hand.
 
-I build the tools I wish existed: disk and file utilities, decompilers, emulators, new runtimes for old games, and apps that keep old hardware useful. Most of it runs offline, ships one build for every OS, and needs **no server and no account**. I like file formats nobody documented, hardware everyone gave up on, and making the same code feel native on Windows, macOS, Linux, Android, and iOS. I also send fixes upstream to projects like Zed and Tauri.
+I build the tools I wish existed: disk and file utilities, decompilers, emulators, streaming and reading apps, and apps that keep old hardware useful. Most of it runs offline, ships one build for every OS, and needs **no server and no account**. I like file formats nobody documented, hardware everyone gave up on, and making the same code feel native on Windows, macOS, Linux, Android, and iOS. I also send fixes upstream to projects like Zed and Tauri.
 
 <br>
 
@@ -39,20 +39,20 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 ## 🛠️ Selected Work
 
 - **🔥 [Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and hash-verifies bootable USB drives, from Linux images to real Windows installers, with a CLI and a desktop app on Windows, macOS, and Linux · `Rust` `CLI` `Slint` `GPL-3.0` `v3.4.1`
-- **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three · `Rust` `CLI` `GPL-3.0` `v1.0`
-  - Sibling: [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), short scripts for niche one-off fixes
+- **🌅 [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Manga, comic, and light novel reader for your files and community sources · `Swift` `Kotlin` `GPL-3.0` `v3.0.0`
+  - Also on Android and e-ink readers as [Moekoma](https://github.com/Stiven-Gjekaj/Moekoma)
+- **🎬 [ZettaStream](https://github.com/Stiven-Gjekaj/ZettaStream)** · Anime, movies, series, and live TV from your Stremio addons and IPTV playlists · `Kotlin` `Swift` `Objective-C` `GPL-3.0` `v1.7.0`
+  - Also on [iPhone & iPad](https://github.com/Stiven-Gjekaj/ZettaStreamIOS) · [Windows, macOS & Linux](https://github.com/Stiven-Gjekaj/ZettaDesktop) · [iPhone 4S on iOS 6](https://github.com/Stiven-Gjekaj/ZettaLite) · [the browser](https://github.com/Stiven-Gjekaj/ZettaLive)
 - **💽 [OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Disk health reader with a CLI and a desktop app that also tests, formats, and erases drives, and measures a health record for disks that report no SMART · `Rust` `Slint` `GPL-3.0` `v1.1`
 - **🔓 [DeForm6](https://github.com/Stiven-Gjekaj/DeForm6)** · Recovers a VB6 project's forms, controls and procedure signatures from the binary, every fact traced to a byte and graded · `Rust` `VB6` `GPL-3.0` `v5.0.1`
 - **💎 [chrysoberyl](https://github.com/Stiven-Gjekaj/chrysoberyl)** · Structural diff for images, animation, video, PDF, SVG, and 3D meshes that reports what changed, rasterized on the CPU so the verdict is the same on every machine · `Rust` `wgpu` `GPL-3.0` `v1.0`
 - **🪵 [hartwood](https://github.com/Stiven-Gjekaj/Hartwood)** · RISC-V (RV64GC) emulator that boots Linux in a terminal and in the browser, with no JIT and no unsafe code · `Rust` `RISC-V` `GPL-3.0` `v1.0`
-- **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Deterministic remake of Azgaar's Fantasy Map Generator that makes print-ready SVG maps from a JSON config, with pinned places that never move and a town map for each one · `Rust` `GPL-3.0` `v2.2.1`
+- **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three · `Rust` `CLI` `GPL-3.0` `v1.0`
+  - Sibling: [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), short scripts for niche one-off fixes
 - **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Keeps a machine's electrical schematic and PLC program in one project, linked by one signal list, and runs the program against a simulated plant · `TypeScript` `PLC` `IEC 61131-3` `GPL-3.0` `v1.3`
-- **🎬 [ZettaStream](https://github.com/Stiven-Gjekaj/ZettaStream)** · Anime, movies, series, and live TV from your Stremio addons and IPTV playlists · `Kotlin` `Swift` `Objective-C` `GPL-3.0` `v1.7.0`
-  - Also on [iPhone & iPad](https://github.com/Stiven-Gjekaj/ZettaStreamIOS) · [Windows, macOS & Linux](https://github.com/Stiven-Gjekaj/ZettaDesktop) · [iPhone 4S on iOS 6](https://github.com/Stiven-Gjekaj/ZettaLite) · [the browser](https://github.com/Stiven-Gjekaj/ZettaLive)
-- **🌅 [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Manga, comic, and light novel reader for your files and community sources · `Swift` `Kotlin` `GPL-3.0` `v3.0.0`
-  - Also on Android and e-ink readers as [Moekoma](https://github.com/Stiven-Gjekaj/Moekoma)
-- **🗓️ [Margin](https://github.com/Stiven-Gjekaj/Margin)** · Android Markdown notes app whose calendar builds itself from the dates in your notes, in English and Albanian · `Kotlin` `Compose` `GPL-3.0` `v1.0.3`
+- **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Deterministic remake of Azgaar's Fantasy Map Generator that makes print-ready SVG maps from a JSON config, with pinned places that never move and a town map for each one · `Rust` `GPL-3.0` `v2.2.1`
 - **🧩 [Inlay](https://github.com/Stiven-Gjekaj/Inlay)** · Android home screen widgets that you draw layer by layer, with live data, plugins, and the same renderer in the editor and on the home screen · `Kotlin` `Compose` `GPL-3.0` `v1.0`
+  - Sibling: [Margin](https://github.com/Stiven-Gjekaj/Margin), a Markdown notes app whose calendar builds itself from the dates in your notes
 - **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `GPL-3.0` `v1.2.0`
   - Also for the iPhone 4S: [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet), a gapless music player with FLAC and Opus · [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX), hardware H.264 screen streaming to OBS
 
