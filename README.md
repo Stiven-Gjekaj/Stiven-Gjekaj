@@ -55,25 +55,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **🧩 [Inlay](https://github.com/Stiven-Gjekaj/Inlay)** · Android home screen widgets drawn to the pixel from layers, with live data, plugins, and one renderer for the editor and the home screen · `Kotlin` `Compose` `GPL-3.0` `v1.0`
   - Sibling: [Margin](https://github.com/Stiven-Gjekaj/Margin), Markdown notes whose calendar builds itself from the dates you write, in English and Albanian
 
-<details>
-<summary><b>More projects</b></summary>
-
-- **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Fantasy map engine for maps a book can cite: a faithful remake of Azgaar's generator with hard pins, print-safe SVG, and a town map for each place · `Rust` `v2.2.1`
-- **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with search, channels, and local subscriptions, and no server or account · `Objective-C` `iOS 6` `v1.2.0`
-  - Also for the iPhone 4S: [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet), a gapless music player with FLAC, Opus, and ReplayGain · [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX), hardware H.264 screen streaming to OBS over USB or Wi-Fi
-- **🌭 [HotDogStand](https://github.com/Stiven-Gjekaj/HotDogStand)** · Ticket manager on your own computer with the look of Windows 7, in one native window and one SQLite file, with no server and no account · `Rust` `Slint` `v1.0`
-- **🧪 [MiruScriptX](https://github.com/Stiven-Gjekaj/MiruScriptX)** · General-purpose scripting language written from scratch, with closures, arrays, maps, and a REPL · `Rust` `v2.1`
-- **🎧 [OpenBook](https://github.com/Stiven-Gjekaj/OpenBook)** · Turns an EPUB into an audiobook on your own machine, splitting narration from dialogue and giving each character a voice · `Python` `TTS`
-- **🔨 [BitSmith](https://github.com/Stiven-Gjekaj/BitSmith)** · Ten file tools that run entirely in the browser, from converting and compressing to PDF, QR codes, and background removal, with no upload · `TypeScript`
-- **🎯 [RewardEnforcedLearning](https://github.com/Stiven-Gjekaj/RewardEnforcedLearning)** · Reinforcement learning workbench that imports nothing, with environments where the best policy for the stated reward is the wrong behaviour · `Python`
-- **📬 [GoQuorra](https://github.com/Stiven-Gjekaj/GoQuorra)** · Job queue for Go where a worker that dies does not take its job with it, over HTTP, gRPC, and PostgreSQL · `Go`
-- **🗣️ [mimikr](https://github.com/Stiven-Gjekaj/mimikr)** · Desktop chatbot that writes like a person you know, with a language model on your own computer · `Python` `Qt` `v1.1`
-- **🎓 [polytechnium](https://github.com/Stiven-Gjekaj/polytechnium)** · Timetable, grades, exams, and deadlines for students of the Polytechnic University of Tirana · `Swift` `iOS` `v2.0.1`
-- **✍️ [markdown-to-wattpad](https://github.com/Stiven-Gjekaj/markdown-to-wattpad)** · Turns a Markdown chapter into Wattpad-ready text with the bold, italics, and alignment in place, all in the browser · `TypeScript`
-- **🐕 [TuneHound](https://github.com/Stiven-Gjekaj/TuneHound)** · Finds a song from a Spotify link, downloads it with yt-dlp, and tags it, as a CLI and a TUI · `Python` `v1.1.1`
-- **🧂 [saltworks](https://github.com/Stiven-Gjekaj/saltworks)** · Nine Claude Code mods, each installed alone: two themes, four guards, a style linter, and two bands above the prompt · `TypeScript`
-
-</details>
+**[Explore more projects ➜](https://github.com/Stiven-Gjekaj?tab=repositories)**
 
 ## 🤝 Open Source Contributions
 
