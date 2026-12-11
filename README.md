@@ -46,28 +46,30 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **💽 [OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Disk health reader with a CLI and a desktop app that also tests, formats, and erases drives, and measures a health record for disks that report no SMART · `Rust` `Slint` `GPL-3.0` `v1.1`
 - **🔓 [DeForm6](https://github.com/Stiven-Gjekaj/DeForm6)** · Recovers a VB6 project's forms, controls and procedure signatures from the binary, every fact traced to a byte and graded · `Rust` `VB6` `GPL-3.0` `v5.0.1`
 - **💎 [chrysoberyl](https://github.com/Stiven-Gjekaj/chrysoberyl)** · Structural diff for images, animation, video, PDF, SVG, and 3D meshes that reports what changed, rasterized on the CPU so the verdict is the same on every machine · `Rust` `wgpu` `GPL-3.0` `v1.0`
+- **⚖️ [Verdikt](https://github.com/Stiven-Gjekaj/Verdikt)** · Game-agnostic mod conflict engine that builds a manifest for each mod, scores every conflict by severity, and reports what breaks · `Rust`
 - **🪵 [hartwood](https://github.com/Stiven-Gjekaj/Hartwood)** · RISC-V (RV64GC) emulator that boots Linux in a terminal and in the browser, with no JIT and no unsafe code · `Rust` `RISC-V` `GPL-3.0` `v1.0`
 - **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three · `Rust` `CLI` `GPL-3.0` `v1.0`
   - Sibling: [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), short scripts for niche one-off fixes
+- **🎙️ [Stenos](https://github.com/Stiven-Gjekaj/stenos)** · Discord bot that records each voice participant separately and transcribes the call locally with Whisper, so no audio leaves the machine · `Python` `Whisper` `GPL-3.0` `v0.2.0.3`
 - **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Keeps a machine's electrical schematic and PLC program in one project, linked by one signal list, and runs the program against a simulated plant · `TypeScript` `PLC` `IEC 61131-3` `GPL-3.0` `v1.3`
-- **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Deterministic remake of Azgaar's Fantasy Map Generator that makes print-ready SVG maps from a JSON config, with pinned places that never move and a town map for each one · `Rust` `GPL-3.0` `v2.2.1`
 - **🧩 [Inlay](https://github.com/Stiven-Gjekaj/Inlay)** · Android home screen widgets that you draw layer by layer, with live data, plugins, and the same renderer in the editor and on the home screen · `Kotlin` `Compose` `GPL-3.0` `v1.0`
   - Sibling: [Margin](https://github.com/Stiven-Gjekaj/Margin), a Markdown notes app whose calendar builds itself from the dates in your notes
-- **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `GPL-3.0` `v1.2.0`
-  - Also for the iPhone 4S: [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet), a gapless music player with FLAC and Opus · [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX), hardware H.264 screen streaming to OBS
 
 <details>
 <summary><b>More projects</b></summary>
 
-- **🧪 [MiruScriptX](https://github.com/Stiven-Gjekaj/MiruScriptX)** · Dynamically typed scripting language written from scratch, with closures, maps, and a REPL · `Rust`
+- **🗺️ [inkland](https://github.com/Stiven-Gjekaj/inkland)** · Deterministic remake of Azgaar's Fantasy Map Generator that makes print-ready SVG maps from a JSON config, with pinned places that never move and a town map for each one · `Rust` `v2.2.1`
+- **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `v1.2.0`
+  - Also for the iPhone 4S: [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet), a gapless music player with FLAC and Opus · [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX), hardware H.264 screen streaming to OBS
+- **🧪 [MiruScriptX](https://github.com/Stiven-Gjekaj/MiruScriptX)** · Dynamically typed scripting language written from scratch, with closures, maps, and a REPL · `Rust` `v2.1`
 - **🎧 [OpenBook](https://github.com/Stiven-Gjekaj/OpenBook)** · Turns an EPUB into an audiobook on your own machine, with its own voice for every character · `Python` `TTS`
 - **🔨 [BitSmith](https://github.com/Stiven-Gjekaj/BitSmith)** · Ten file tools that run entirely in the browser, with no upload and no account · `TypeScript`
 - **🎯 [RewardEnforcedLearning](https://github.com/Stiven-Gjekaj/RewardEnforcedLearning)** · Reinforcement learning workbench that imports nothing, with every run reproducible from its seed · `Python`
 - **📬 [GoQuorra](https://github.com/Stiven-Gjekaj/GoQuorra)** · Lightweight distributed job queue for Go · `Go`
-- **🗣️ [mimikr](https://github.com/Stiven-Gjekaj/mimikr)** · Desktop chatbot that writes like a person you know, with a language model on your own computer · `Python` `Qt`
-- **🎓 [polytechnium](https://github.com/Stiven-Gjekaj/polytechnium)** · Timetable, grades, exams, and deadlines for students of the Polytechnic University of Tirana · `Swift` `iOS`
+- **🗣️ [mimikr](https://github.com/Stiven-Gjekaj/mimikr)** · Desktop chatbot that writes like a person you know, with a language model on your own computer · `Python` `Qt` `v1.1`
+- **🎓 [polytechnium](https://github.com/Stiven-Gjekaj/polytechnium)** · Timetable, grades, exams, and deadlines for students of the Polytechnic University of Tirana · `Swift` `iOS` `v2.0.1`
 - **✍️ [markdown-to-wattpad](https://github.com/Stiven-Gjekaj/markdown-to-wattpad)** · Turns a Markdown chapter into text ready to paste into the Wattpad writer, in the browser · `TypeScript`
-- **🐕 [TuneHound](https://github.com/Stiven-Gjekaj/TuneHound)** · Finds a song from a Spotify link, downloads it, and tags it, as a CLI and a TUI · `Python`
+- **🐕 [TuneHound](https://github.com/Stiven-Gjekaj/TuneHound)** · Finds a song from a Spotify link, downloads it, and tags it, as a CLI and a TUI · `Python` `v1.1.1`
 - **🧂 [saltworks](https://github.com/Stiven-Gjekaj/saltworks)** · Nine mods for Claude Code: themes, guards for risky git actions, and a style linter · `TypeScript`
 
 </details>
