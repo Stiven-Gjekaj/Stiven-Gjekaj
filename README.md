@@ -75,8 +75,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 </details>
 
-**[Explore more projects ➜](https://github.com/Stiven-Gjekaj?tab=repositories)**
-
 ## 🤝 Open Source Contributions
 
 - **🦀 [Tauri](https://github.com/tauri-apps/tauri)** · Framework for small, fast desktop and mobile apps with a web frontend · `Rust`
