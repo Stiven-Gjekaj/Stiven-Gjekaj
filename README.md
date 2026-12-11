@@ -46,12 +46,12 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **💽 [OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Reads the health of every disk, including USB bridges, SD, and eMMC, keeps a health record for disks with no SMART, and tests, formats, and erases them · `Rust` `Slint` `v1.1`
 - **🔓 [DeForm6](https://github.com/Stiven-Gjekaj/DeForm6)** · Recovers a VB6 project's forms, controls, properties, and procedure signatures from the binary, each fact graded proven, inferred, or unrecoverable · `Rust` `VB6` `v5.0.1`
 - **💎 [chrysoberyl](https://github.com/Stiven-Gjekaj/chrysoberyl)** · Structural diff for images, animation, video, PDF, SVG, and 3D meshes that reports what changed, rasterized on the CPU so the verdict is the same on every machine · `Rust` `wgpu` `v1.0`
-- **⚖️ [Verdikt](https://github.com/Stiven-Gjekaj/Verdikt)** · Game-agnostic mod conflict engine that builds a file manifest for each mod and a conflict graph, then scores each conflict by severity · `Rust`
+- **⚖️ [Verdikt](https://github.com/Stiven-Gjekaj/Verdikt)** · Finds the files your game mods overwrite before you load them, from zip, 7z, BSA, and BA2, as a CLI, a terminal UI, and a page in the browser · `Rust` `WASM` `v1.0`
 - **🪵 [hartwood](https://github.com/Stiven-Gjekaj/Hartwood)** · RISC-V (RV64GC) emulator that boots xv6 and Linux, natively and in the browser through WebAssembly, with no JIT and no unsafe code · `Rust` `RISC-V` `v1.0`
 - **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, such as f3probe, badblocks, and caffeinate, as one command on all three · `Rust` `CLI` `v1.0`
   - Sibling: [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), 20 small fixes that helped once, as one command
-- **🎙️ [Stenos](https://github.com/Stiven-Gjekaj/stenos)** · Discord bot that records each voice participant separately and turns the call into one speaker-attributed transcript, with Whisper running locally · `Python` `Whisper` `v0.2.0.3`
-- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Keeps a machine's electrical schematic and PLC program in one project, linked by one signal list, and simulates a plant with no hardware · `TypeScript` `PLC` `v1.3`
+- **🎙️ [Stenos](https://github.com/Stiven-Gjekaj/stenos)** · Discord bot that records each voice in a call on its own stream and transcribes it locally with Whisper, with a speaker and a time on each line · `Python` `Whisper` `v1.0.0`
+- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Keeps a machine's electrical schematic and PLC program in one project, linked by one signal list, and simulates a plant with no hardware · `TypeScript` `PLC` `v1.4`
 - **🧩 [Inlay](https://github.com/Stiven-Gjekaj/Inlay)** · Android home screen widgets drawn to the pixel from layers, with live data, plugins, and one renderer for the editor and the home screen · `Kotlin` `Compose` `v1.0`
   - Sibling: [Margin](https://github.com/Stiven-Gjekaj/Margin), Markdown notes whose calendar builds itself from the dates you write, in English and Albanian
 
