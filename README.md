@@ -56,6 +56,22 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **📱 [RetroTube](https://github.com/Stiven-Gjekaj/RetroTube)** · YouTube client for a jailbroken iPhone 4S on iOS 6, with no outside server · `Objective-C` `iOS 6` `GPL-3.0` `v1.2.0`
   - Also for the iPhone 4S: [Groovelet](https://github.com/Stiven-Gjekaj/Groovelet), a gapless music player with FLAC and Opus · [RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX), hardware H.264 screen streaming to OBS
 
+<details>
+<summary><b>More projects</b></summary>
+
+- **🧪 [MiruScriptX](https://github.com/Stiven-Gjekaj/MiruScriptX)** · Dynamically typed scripting language written from scratch, with closures, maps, and a REPL · `Rust`
+- **🎧 [OpenBook](https://github.com/Stiven-Gjekaj/OpenBook)** · Turns an EPUB into an audiobook on your own machine, with its own voice for every character · `Python` `TTS`
+- **🔨 [BitSmith](https://github.com/Stiven-Gjekaj/BitSmith)** · Ten file tools that run entirely in the browser, with no upload and no account · `TypeScript`
+- **🎯 [RewardEnforcedLearning](https://github.com/Stiven-Gjekaj/RewardEnforcedLearning)** · Reinforcement learning workbench that imports nothing, with every run reproducible from its seed · `Python`
+- **📬 [GoQuorra](https://github.com/Stiven-Gjekaj/GoQuorra)** · Lightweight distributed job queue for Go · `Go`
+- **🗣️ [mimikr](https://github.com/Stiven-Gjekaj/mimikr)** · Desktop chatbot that writes like a person you know, with a language model on your own computer · `Python` `Qt`
+- **🎓 [polytechnium](https://github.com/Stiven-Gjekaj/polytechnium)** · Timetable, grades, exams, and deadlines for students of the Polytechnic University of Tirana · `Swift` `iOS`
+- **✍️ [markdown-to-wattpad](https://github.com/Stiven-Gjekaj/markdown-to-wattpad)** · Turns a Markdown chapter into text ready to paste into the Wattpad writer, in the browser · `TypeScript`
+- **🐕 [TuneHound](https://github.com/Stiven-Gjekaj/TuneHound)** · Finds a song from a Spotify link, downloads it, and tags it, as a CLI and a TUI · `Python`
+- **🧂 [saltworks](https://github.com/Stiven-Gjekaj/saltworks)** · Nine mods for Claude Code: themes, guards for risky git actions, and a style linter · `TypeScript`
+
+</details>
+
 **[Explore more projects ➜](https://github.com/Stiven-Gjekaj?tab=repositories)**
 
 ## 🤝 Open Source Contributions
