@@ -42,4 +42,5 @@ python3 scripts/build_stack.py
   a comment next to the function that draws it.
 
 Run it after changing `COLUMNS` or a logo, then commit the files it writes and
-update the alt text of the matching row in the profile README.
+update the alt text of the wall image in the profile README, which lists every
+tile by name.
