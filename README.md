@@ -51,7 +51,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, such as f3probe, badblocks, and caffeinate, as one command on all three · `Rust` `CLI` `v1.0`
   - Sibling: [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), 20 small fixes that helped once, as one command
 - **🎙️ [Stenos](https://github.com/Stiven-Gjekaj/stenos)** · Discord bot that records each voice in a call on its own stream and transcribes it locally with Whisper, with a speaker and a time on each line · `Python` `Whisper` `v1.0.0`
-- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Keeps a machine's electrical schematic and PLC program in one project, linked by one signal list, and simulates a plant with no hardware · `TypeScript` `PLC` `v1.4`
+- **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Keeps a machine's electrical schematic and PLC program in one project, linked by one signal list, and simulates a plant with no hardware · `TypeScript` `PLC` `v1.5`
 - **🧩 [Inlay](https://github.com/Stiven-Gjekaj/Inlay)** · Android home screen widgets drawn to the pixel from layers, with live data, plugins, and one renderer for the editor and the home screen · `Kotlin` `Compose` `v1.0`
   - Sibling: [Margin](https://github.com/Stiven-Gjekaj/Margin), Markdown notes whose calendar builds itself from the dates you write, in English and Albanian
 
