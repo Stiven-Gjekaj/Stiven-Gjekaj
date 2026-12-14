@@ -8,7 +8,9 @@ A book released by edition, such as `edition-2`, is shown as `Edition 2`.
 Projects with no release are left alone.
 
 It also keeps the act and chapter counts of the Soultale line in step with
-the OPDS catalog of readsoultale.com.
+the OPDS catalog of readsoultale.com. The book lines, Soultale and the
+edition tags, moved to the Paper Trail Development README, so on this README
+both steps find nothing to change and are kept for a book line added back.
 
 Usage, from the repository root:
 

@@ -18,6 +18,8 @@ python3 scripts/sync_versions.py
 - Shows a book released by edition, such as `edition-2`, as `Edition 2`.
 - Sets the act and chapter counts of the Soultale line from the OPDS catalog
   of readsoultale.com.
+- The book lines now live in the Paper Trail Development README, so the
+  edition and Soultale steps change nothing here until a book line comes back.
 
 `.github/workflows/sync-versions.yml` runs it once a day and commits any
 change under the profile owner's name, with the list of changes in the commit
