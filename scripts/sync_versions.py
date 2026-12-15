@@ -92,6 +92,9 @@ SOULTALE = re.compile(r"(\[Soultale\]\(https://readsoultale\.com\)\*\* · .*? in
 
 def soultale(lines):
     """Set the Soultale line's acts and chapters from the site. True if it changed."""
+    if not any(SOULTALE.search(line) for line in lines):
+        # No Soultale line, so there is nothing to set and no need to read the site.
+        return False
     try:
         req = urllib.request.Request(SOULTALE_OPDS, headers={"User-Agent": "sync_versions"})
         with urllib.request.urlopen(req, timeout=30) as r:
