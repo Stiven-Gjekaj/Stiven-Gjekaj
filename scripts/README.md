@@ -21,6 +21,13 @@ python3 scripts/sync_versions.py
 - The book lines now live in the Paper Trail Development README, so the
   edition and Soultale steps change nothing here until a book line comes back.
 
+Without a token, GitHub allows 60 API requests an hour, and each project line
+can take two. Set `GITHUB_TOKEN` before a run by hand to raise that limit:
+
+```bash
+GITHUB_TOKEN=$(gh auth token) python3 scripts/sync_versions.py
+```
+
 `.github/workflows/sync-versions.yml` runs it once a day and commits any
 change under the profile owner's name, with the list of changes in the commit
 body. Run it by hand from **Actions > Sync versions > Run workflow**.
