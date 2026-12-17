@@ -63,7 +63,9 @@ def latest(slug):
     release = api(f"{slug}/releases/latest")
     if release:
         return release["tag_name"]
-    newest = api(f"{slug}/releases?per_page=1")
+    # A token that can push to the repository also sees its draft releases, so
+    # skip those: a draft is not out yet.
+    newest = [r for r in api(f"{slug}/releases?per_page=10") or [] if not r.get("draft")]
     return newest[0]["tag_name"] if newest else None
 
 
