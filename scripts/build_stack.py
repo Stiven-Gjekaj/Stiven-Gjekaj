@@ -9,7 +9,8 @@ Usage, from the repository root:
 
     python3 scripts/build_stack.py
 
-Edit COLUMNS below to change the stack, then commit the files in assets/stack/.
+Edit COLUMNS below to change the stack, then commit the files it writes in
+assets/stack/, assets/papertrail/ and assets/icons/.
 Only the Python standard library is needed. It downloads icons from
 skillicons.dev and cdn.simpleicons.org, and reads the vendored logos in
 assets/icons/src/.
@@ -26,8 +27,8 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parent.parent / "assets" / "stack"
 SRC = Path(__file__).resolve().parent.parent / "assets" / "icons" / "src"  # vendored logos
 
-# Each row: file name -> icons, left to right. Names are skillicons ids,
-# or one of the custom tiles defined further down.
+# Each column: a name for it -> icons, top to bottom. Names are skillicons
+# ids, or one of the custom tiles defined further down.
 # The tech stack is one wall of icons: columns of four related tiles, side by
 # side, with no labels. A skill needs no featured project to be here. The other
 # tiles stay defined below, so one can move into a column.
