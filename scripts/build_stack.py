@@ -37,7 +37,8 @@ COLUMNS = {
     "c": ["c", "cpp", "lua", "riscv"],
     "apple": ["swift", "swiftui", "objc", "theos"],
     "android": ["kotlin", "compose", "android", "ffmpeg"],
-    "general": ["python", "ts", "react", "go"],
+    "web": ["ts", "react", "electron", "go"],
+    "ai": ["python", "onnx", "whisper", "ollama"],
     "backend": ["sqlite", "redis", "docker", "githubactions"],
     "platforms": ["windows", "apple", "linux", "bash"],
 }
@@ -330,6 +331,8 @@ CUSTOM = {
     "opengles": lambda: glyph_tile("opengl", "#5586A4", scale=9.6, dy=-46,
                                    extra=f'<path fill="#fff" d="{ES}"/>'),
     "whisper": whisper,
+    "onnx": lambda: glyph_tile("onnx", "#005CED"),
+    "ollama": lambda: glyph_tile("ollama", DARK),
 }
 
 
