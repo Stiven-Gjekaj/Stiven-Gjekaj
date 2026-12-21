@@ -60,6 +60,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 ## 🤝 Open Source Contributions
 
+- **🧠 [Strata](https://github.com/Niko1221/Strata)** · Runs big AI models on consumer hardware, with one inference engine for Intel, AMD, Nvidia, and Apple · `C++` `CUDA`
 - **🦀 [Tauri](https://github.com/tauri-apps/tauri)** · Framework for small, fast desktop and mobile apps with a web frontend · `Rust`
 - **📝 [Zed](https://github.com/zed-industries/zed)** · High-performance, multiplayer code editor written in Rust · `Rust`
 - **🛢️ [Diesel](https://github.com/diesel-rs/diesel)** · Safe, extensible ORM and query builder for Rust · `Rust` `SQLite`
