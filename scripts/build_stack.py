@@ -36,9 +36,9 @@ COLUMNS = {
     "rust": ["rust", "slint", "wgpu", "wasm"],
     "c": ["c", "cpp", "lua", "riscv"],
     "apple": ["swift", "swiftui", "objc", "theos"],
-    "android": ["kotlin", "compose", "android", "ffmpeg"],
-    "web": ["ts", "react", "electron", "go"],
-    "ai": ["python", "onnx", "whisper", "ollama"],
+    "android": ["kotlin", "compose", "android", "vlc"],
+    "web": ["ts", "react", "vite", "electron"],
+    "python": ["python", "go", "whisper", "ffmpeg"],
     "backend": ["sqlite", "redis", "docker", "githubactions"],
     "platforms": ["windows", "apple", "linux", "bash"],
 }
