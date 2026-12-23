@@ -48,8 +48,8 @@ COLUMNS = {
 STUDIO_OUT = OUT.parent / "papertrail"
 STUDIO_ROWS = {
     "engines": ["unity", "godot", "fabric", "melonloader", "opengles", "sdl"],
-    "languages": ["cs", "c", "cpp", "objc", "java", "rust", "lua"],
-    "tools": ["blender", "git", "gradle", "trello", "xcode", "theos"],
+    "languages": ["cs", "c", "cpp", "objc", "java", "rust", "ts", "python", "lua"],
+    "tools": ["blender", "git", "githubactions", "gradle", "cmake", "vite", "trello", "xcode", "theos"],
 }
 
 DARK = "#242938"  # the dark tile colour skillicons uses
