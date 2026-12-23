@@ -48,7 +48,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **💎 [chrysoberyl](https://github.com/Stiven-Gjekaj/chrysoberyl)** · Structural diff for images, animation, video, PDF, SVG, and 3D meshes that reports what changed, rasterized on the CPU so the verdict is the same on every machine · `Rust` `wgpu` `v1.0`
 - **⚖️ [Verdikt](https://github.com/Stiven-Gjekaj/Verdikt)** · Finds the files your game mods overwrite before you load them, from zip, 7z, BSA, and BA2, as a CLI, a terminal UI, and a page in the browser · `Rust` `WASM` `v1.0`
 - **🪵 [hartwood](https://github.com/Stiven-Gjekaj/Hartwood)** · RISC-V (RV64GC) emulator that boots xv6 and Linux, natively and in the browser through WebAssembly, with no JIT and no unsafe code · `Rust` `RISC-V` `v1.0`
-- **♟️ [Imperator](https://github.com/Stiven-Gjekaj/Imperator)** · Chess bot that plays like a human at each level from 400 to 3000 Elo, with Maia-3 for the human move and Stockfish for the strength, as a UCI engine · `Rust` `ONNX` `v2.1`
 - **🧰 [AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, such as f3probe, badblocks, and caffeinate, as one command on all three · `Rust` `CLI` `v1.0`
   - Sibling: [AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities), 20 small fixes that helped once, as one command
 - **🎙️ [Stenos](https://github.com/Stiven-Gjekaj/stenos)** · Discord bot that records each voice in a call on its own stream and transcribes it locally with Whisper, with a speaker and a time on each line · `Python` `Whisper` `v1.0.0`
@@ -72,8 +71,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **📨 [FastStream](https://github.com/ag2ai/faststream)** · Python framework for services on Kafka, RabbitMQ, NATS, and Redis message brokers · `Python`
 - **📺 [ImprovedTube](https://github.com/code-charity/youtube)** · YouTube extension with 350+ tweaks for playback, UI, and discovery · `JavaScript` `CSS`
 - **📚 [Alexandrie](https://github.com/Smaug6739/Alexandrie)** · Open-source offline-first knowledge management platform · `Vue` `TypeScript` `Go`
-- **🔮 [Ante](https://github.com/jfecher/ante)** · Low-level functional language exploring safe shared mutability · `Rust` `LLVM`
-- **💾 [DOSBox Staging](https://github.com/dosbox-staging/dosbox-staging)** · Modern continuation of the DOSBox emulator for running DOS games and software · `C++`
 
 ## 🏢 Organizations
 
