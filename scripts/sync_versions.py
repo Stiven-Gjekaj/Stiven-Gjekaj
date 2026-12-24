@@ -120,7 +120,7 @@ def soultale(lines):
 
 
 def main():
-    lines = README.read_text().split("\n")
+    lines = README.read_text(encoding="utf-8").split("\n")
     changed = soultale(lines)
     for i, line in enumerate(lines):
         m = LINE.match(line)
@@ -148,7 +148,7 @@ def main():
         print(f"{m['name']}: {current or 'no tag'} -> {new}")
         changed = True
     if changed:
-        README.write_text("\n".join(lines))
+        README.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     else:
         print("All versions are up to date.")
 
