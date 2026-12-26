@@ -33,7 +33,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 </div>
 
-## Selected Work
+## 🛠️ Selected Work
 
 - **[Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and hash-verifies bootable USB drives, from Linux images to real Windows installers, with a CLI and a desktop app on Windows, macOS, and Linux · `Rust` `Slint` `v3.4.1`
 - **[Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Calm manga, comic, and light novel reader for iPhone and iPad, with OPDS, Suwayomi, Aidoku, and Paperback sources · `Swift` `Kotlin` `v3.0.0`
@@ -56,7 +56,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 **[Explore more projects ➜](https://github.com/Stiven-Gjekaj?tab=repositories)**
 
-## Open Source Contributions
+## 🤝 Open Source Contributions
 
 - **[Tauri](https://github.com/tauri-apps/tauri)** · Framework for small, fast desktop and mobile apps with a web frontend · `Rust`
 - **[Zed](https://github.com/zed-industries/zed)** · High-performance, multiplayer code editor written in Rust · `Rust`
@@ -71,20 +71,22 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **[ImprovedTube](https://github.com/code-charity/youtube)** · YouTube extension with 350+ tweaks for playback, UI, and discovery · `JavaScript` `CSS`
 - **[Alexandrie](https://github.com/Smaug6739/Alexandrie)** · Open-source offline-first knowledge management platform · `Vue` `TypeScript` `Go`
 
-## Organizations
+## 🏢 Organizations
 
 - **[Code Charity](https://github.com/code-charity)** · Open-source collective building browser extensions and crowd-sourced web fixes for 850k+ users
 - **[Paper Trail Development](https://github.com/ThePaperTrailTeam)** · Founder and developer of an indie studio making games, mods, and stories
 
-## Certifications
+## 📜 Certifications
 
-- **[Porting Software to RISC-V](https://www.credly.com/badges/bab7ba00-4808-4eb0-9925-663254e4c723)** · The Linux Foundation, LFD114 · `Advanced`
-- **[Getting Started with Rust](https://www.credly.com/badges/07f56f17-1706-48db-b5b8-fc716ea2dba3)** · The Linux Foundation, LFEL1002
-- **[Test and Measurement](https://www.credly.com/users/stiven-gjekaj)** · Five NI (National Instruments) badges: measurement, sensors, instruments, AC and DC signals
+- **[Porting Software to RISC-V](https://www.credly.com/badges/bab7ba00-4808-4eb0-9925-663254e4c723)** · Moves C, C++, and assembly code to RISC-V, with vector intrinsics and low-level parts such as OpenSBI and U-Boot · `Linux Foundation` `Advanced`
+- **[Getting Started with Rust](https://www.credly.com/badges/07f56f17-1706-48db-b5b8-fc716ea2dba3)** · Rust's main features, how it works with other languages, and building projects with Cargo · `Linux Foundation`
+- **[Introduction to Linux](https://www.credly.com/badges/cb784460-6d3b-4fcb-88aa-6ec701923956)** · The command line, system startup, networking, scripting, and local security across the major distributions · `Linux Foundation`
+- **[Test and Measurement](https://www.credly.com/users/stiven-gjekaj)** · Five badges on choosing sensors and instruments, wiring them correctly, and taking accurate readings · `National Instruments`
+  - [Measurement](https://www.credly.com/badges/ac855251-b35b-4b92-a650-c0b87186da52) · [Sensors](https://www.credly.com/badges/dd122ff9-441a-43dd-badb-a8fd3a7ab459) · [Instruments](https://www.credly.com/badges/a118cbc9-b71b-4179-b3a0-f94bd09283c8) · [AC signals](https://www.credly.com/badges/eaf94006-476e-4b46-a740-89502ceecd61) · [DC signals](https://www.credly.com/badges/cfdbeb72-ce44-4d84-a3e9-735481dd3492)
 
 **[View all on Credly ➜](https://www.credly.com/users/stiven-gjekaj)**
 
-## The Tech Stack
+## ⚡ The Tech Stack
 
 <div align="center">
 
@@ -92,7 +94,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 
 </div>
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
