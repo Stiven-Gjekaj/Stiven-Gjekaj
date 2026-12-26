@@ -48,8 +48,9 @@ python3 scripts/build_stack.py
   `CUSTOM` first: `glyph_tile` draws one from its Simple Icons name. A name in
   neither place stops the build with an error.
 - `HEADER` lists the single icons the script builds: the header icons, and the
-  Cydia and SideStore icons under Selected Work. The Gmail and LinkedIn icons
-  are not in it, because the README loads them from skillicons.dev.
+  Cydia and SideStore icons, which the README no longer shows. The Gmail and
+  LinkedIn icons are not in it, because the README loads them from
+  skillicons.dev.
 - Also builds the Engines & Tools rows of the Paper Trail Development README
   in `assets/papertrail/`, from `STUDIO_ROWS`. That README links to them here,
   so a rebuild updates it too.
