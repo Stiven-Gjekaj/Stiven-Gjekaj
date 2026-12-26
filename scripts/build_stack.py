@@ -413,7 +413,7 @@ def sidestore():
             f'<g fill="#fff" transform="translate(53 53) scale(0.75)">{paths}</g></svg>')
 
 
-# Single icons for the header, written to assets/icons/.
+# Single icons, written to assets/icons/.
 def upwork():
     # Upwork's own "up" mark (Simple Icons) in white on its brand green, like its app icon.
     return glyph_tile("upwork", "#14A800")
@@ -425,7 +425,13 @@ def fiverr():
     return glyph_tile("fiverr", "#1DBF73", scale=9.0)
 
 
-HEADER = {"kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
+def credly():
+    # Credly's own wordmark (Simple Icons) in white on its brand orange, sized like Fiverr's.
+    return glyph_tile("credly", "#FF6B00", scale=9.0)
+
+
+# The header icons, and the Cydia and SideStore icons under Selected Work.
+HEADER = {"credly": credly, "kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
 
 
 def tile_of(name):

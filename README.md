@@ -18,6 +18,9 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 <a href="https://www.linkedin.com/in/stivengjekaj">
 <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
 </a>
+<a href="https://www.credly.com/users/stiven-gjekaj">
+<img src="assets/icons/credly.svg" alt="Credly"/>
+</a>
 <a href="https://www.upwork.com/freelancers/~01691a3b5f45fe3e65">
 <img src="assets/icons/upwork.svg" alt="Upwork"/>
 </a>
@@ -26,12 +29,6 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 </a>
 <a href="https://ko-fi.com/stivengjekaj">
 <img src="assets/icons/kofi.svg" alt="Ko-fi"/>
-</a>
-<a href="https://stiven-gjekaj.github.io/cydia/">
-<img src="assets/icons/cydia.svg" alt="My Cydia repo"/>
-</a>
-<a href="https://stiven-gjekaj.github.io/sidestore-source/">
-<img src="assets/icons/sidestore.svg" alt="My SideStore source"/>
 </a>
 
 </div>
@@ -54,6 +51,8 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **🔌 [IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Keeps a machine's electrical schematic and PLC program in one project, linked by one signal list, and simulates a plant with no hardware · `TypeScript` `PLC` `v1.5`
 - **🧩 [Inlay](https://github.com/Stiven-Gjekaj/Inlay)** · Android home screen widgets drawn to the pixel from layers, with live data, plugins, and one renderer for the editor and the home screen · `Kotlin` `Compose` `v1.0`
   - Sibling: [Margin](https://github.com/Stiven-Gjekaj/Margin), Markdown notes whose calendar builds itself from the dates you write, in English and Albanian
+
+**Get my iPhone and iPad apps:** <a href="https://stiven-gjekaj.github.io/sidestore-source/"><img src="assets/icons/sidestore.svg" width="24" align="absmiddle" alt=""/> SideStore</a> · <a href="https://stiven-gjekaj.github.io/cydia/"><img src="assets/icons/cydia.svg" width="24" align="absmiddle" alt=""/> Cydia</a>
 
 **[Explore more projects ➜](https://github.com/Stiven-Gjekaj?tab=repositories)**
 
