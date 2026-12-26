@@ -76,6 +76,12 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **🤝 [Code Charity](https://github.com/code-charity)** · Open-source collective building browser extensions and crowd-sourced web fixes for 850k+ users
 - **📄 [Paper Trail Development](https://github.com/ThePaperTrailTeam)** · Founder and developer of an indie studio making games, mods, and stories
 
+## 📜 Certifications
+
+- **[Porting Software to RISC-V](https://www.credly.com/badges/bab7ba00-4808-4eb0-9925-663254e4c723)** · The Linux Foundation, LFD114 · `Advanced`
+- **[Getting Started with Rust](https://www.credly.com/badges/07f56f17-1706-48db-b5b8-fc716ea2dba3)** · The Linux Foundation, LFEL1002
+- **[Test and Measurement](https://www.credly.com/users/stiven-gjekaj)** · Five NI (National Instruments) badges: measurement, sensors, instruments, AC and DC signals
+
 ## ⚡ The Tech Stack
 
 <div align="center">
