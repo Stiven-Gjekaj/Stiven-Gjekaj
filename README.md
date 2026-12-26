@@ -79,6 +79,7 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 ## 📜 Certifications
 
 - **[Porting Software to RISC-V](https://www.credly.com/badges/bab7ba00-4808-4eb0-9925-663254e4c723)** · Moves C, C++, and assembly code to RISC-V, with vector intrinsics and low-level parts such as OpenSBI and U-Boot · `Linux Foundation` `Advanced`
+- **[RT-Thread RTOS on RISC-V](https://www.credly.com/badges/8719f6a3-e052-42c9-992a-164136b10eea)** · Adapts the RT-Thread real-time OS to RISC-V microcontrollers, with multi-threaded programs and device drivers · `Linux Foundation` `Intermediate`
 - **[Getting Started with Rust](https://www.credly.com/badges/07f56f17-1706-48db-b5b8-fc716ea2dba3)** · Rust's main features, how it works with other languages, and building projects with Cargo · `Linux Foundation`
 - **[Introduction to Linux](https://www.credly.com/badges/cb784460-6d3b-4fcb-88aa-6ec701923956)** · The command line, system startup, networking, scripting, and local security across the major distributions · `Linux Foundation`
 - **[Test and Measurement](https://www.credly.com/users/stiven-gjekaj)** · Five badges on choosing sensors and instruments, wiring them correctly, and taking accurate readings · `National Instruments`
