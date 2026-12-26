@@ -82,6 +82,8 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **[Getting Started with Rust](https://www.credly.com/badges/07f56f17-1706-48db-b5b8-fc716ea2dba3)** · The Linux Foundation, LFEL1002
 - **[Test and Measurement](https://www.credly.com/users/stiven-gjekaj)** · Five NI (National Instruments) badges: measurement, sensors, instruments, AC and DC signals
 
+**[View all on Credly ➜](https://www.credly.com/users/stiven-gjekaj)**
+
 ## ⚡ The Tech Stack
 
 <div align="center">
