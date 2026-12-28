@@ -9,7 +9,6 @@ I'm Stiven Gjekaj, an Electronics Engineering student at the Polytechnic Univers
 - **What I build** · Disk and file utilities, decompilers, emulators, streaming and reading apps, and apps that keep old hardware useful
 - **How I build it** · Offline first, one build for every OS, and no server or account unless the job needs one
 - **What I like** · File formats nobody documented, hardware everyone gave up on, and code that feels native on every platform
-- **What I write** · [Soultale](https://readsoultale.com), an ongoing fantasy saga
 
 ## 🏢 Organizations
 
