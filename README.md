@@ -29,7 +29,7 @@ I build the tools I wish existed: disk utilities, decompilers, emulators, and ap
 <img src="assets/icons/kofi.svg" alt="Ko-fi"/>
 </a>
 
-**[Projects](PROJECTS.md)** · **[Contributions](CONTRIBUTIONS.md)** · **[Certifications](CERTIFICATIONS.md)** · **[Info](INFO.md)**
+**[Projects](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/PROJECTS.md)** · **[Contributions](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/CONTRIBUTIONS.md)** · **[Certifications](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/CERTIFICATIONS.md)** · **[Info](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/INFO.md)**
 
 </div>
 
@@ -48,7 +48,7 @@ I build the tools I wish existed: disk utilities, decompilers, emulators, and ap
 - **[IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Electrical schematics and PLC programs in one linked project · `TypeScript` `PLC` `v1.5`
 - **[Inlay](https://github.com/Stiven-Gjekaj/Inlay)** · Android home screen widgets, drawn to the pixel · `Kotlin` `Compose` `v1.0`
 
-**[All 35 projects ➜](PROJECTS.md)**
+**[All 35 projects ➜](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/PROJECTS.md)**
 
 ## 🤝 Open Source Contributions
 
@@ -65,7 +65,7 @@ I build the tools I wish existed: disk utilities, decompilers, emulators, and ap
 - **[FastStream](https://github.com/ag2ai/faststream)** · Python framework for Kafka, RabbitMQ, NATS, and Redis · `Python`
 - **[ImprovedTube](https://github.com/code-charity/youtube)** · YouTube extension with 350+ tweaks · `JavaScript`
 
-**[All contributions ➜](CONTRIBUTIONS.md)**
+**[All contributions ➜](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/CONTRIBUTIONS.md)**
 
 ## 📜 Certifications
 
@@ -74,9 +74,9 @@ I build the tools I wish existed: disk utilities, decompilers, emulators, and ap
 - **[Getting Started with Rust](https://www.credly.com/badges/07f56f17-1706-48db-b5b8-fc716ea2dba3)** · Linux Foundation
 - **[Introduction to Linux](https://www.credly.com/badges/cb784460-6d3b-4fcb-88aa-6ec701923956)** · Linux Foundation
 - **[MongoDB Overview](https://www.credly.com/badges/b7050666-bbd3-4f62-81c8-28c1ffbf5cfe)** · MongoDB
-- **[Test and Measurement](CERTIFICATIONS.md)** · Five badges from National Instruments
+- **[Test and Measurement](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/CERTIFICATIONS.md)** · Five badges from National Instruments
 
-**[All 12 certifications ➜](CERTIFICATIONS.md)**
+**[All 12 certifications ➜](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/CERTIFICATIONS.md)**
 
 ## 📊 GitHub Stats
 
