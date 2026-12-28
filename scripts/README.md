@@ -9,6 +9,7 @@ standard library and run from the repository root.
 python3 scripts/sync_versions.py
 ```
 
+- Works on `README.md` and `PROJECTS.md`.
 - Sets the version tag at the end of each project line to that project's
   latest GitHub release. Projects owned by someone else are skipped.
 - Writes `vX.Y` when the patch is 0, and the full tag otherwise. A tag that
@@ -22,7 +23,8 @@ python3 scripts/sync_versions.py
   edition and Soultale steps change nothing here until a book line comes back.
 
 Without a token, GitHub allows 60 API requests an hour, and each project line
-can take two. Set `GITHUB_TOKEN` before a run by hand to raise that limit:
+can take two. `PROJECTS.md` lists every project, so a run without a token can
+hit that limit. Set `GITHUB_TOKEN` before a run by hand to raise that limit:
 
 ```bash
 GITHUB_TOKEN=$(gh auth token) python3 scripts/sync_versions.py
@@ -48,7 +50,7 @@ python3 scripts/build_stack.py
   `CUSTOM` first: `glyph_tile` draws one from its Simple Icons name. A name in
   neither place stops the build with an error.
 - `HEADER` lists the single icons the script builds: the header icons, and the
-  Cydia and SideStore icons, which the README no longer shows. The Gmail and
+  Cydia and SideStore icons, which no page shows now. The Gmail and
   LinkedIn icons are not in it, because the README loads them from
   skillicons.dev.
 - Also builds the Engines & Tools rows of the Paper Trail Development README
@@ -59,5 +61,5 @@ python3 scripts/build_stack.py
   a comment next to the function that draws it.
 
 Run it after changing `COLUMNS` or a logo, then commit the files it writes and
-update the alt text of the wall image in the profile README, which lists every
-tile by name.
+update the alt text of the wall image in `INFO.md`, which lists every tile by
+name.

@@ -430,7 +430,7 @@ def credly():
     return glyph_tile("credly", "#FF6B00", scale=9.0)
 
 
-# The header icons, and the Cydia and SideStore icons, which the README no longer shows.
+# The header icons, and the Cydia and SideStore icons, which no page shows now.
 HEADER = {"credly": credly, "kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
 
 
