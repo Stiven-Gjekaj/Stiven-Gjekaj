@@ -66,10 +66,10 @@ I build the tools I wish existed: disk and file utilities, decompilers, emulator
 - **[netboot.xyz](https://github.com/netbootxyz/netboot.xyz)** · Network boot menu that installs or runs dozens of operating systems over the internet · `iPXE`
 - **[Spyder](https://github.com/spyder-ide/spyder)** · Scientific Python IDE with an editor, an IPython console, and a variable explorer · `Python` `Qt`
 - **[go-git](https://github.com/go-git/go-git)** · Highly extensible Git implementation in pure Go · `Go`
+- **[Flectar Mail](https://github.com/flectar/mail)** · Native mail app built for speed, with instant startup and about 20 MB of memory at idle · `Rust`
 - **[Danger](https://github.com/danger/danger-js)** · Automates the routine checks of code review in CI, so reviewers stop writing "you forgot to" · `TypeScript`
 - **[FastStream](https://github.com/ag2ai/faststream)** · Python framework for services on Kafka, RabbitMQ, NATS, and Redis message brokers · `Python`
 - **[ImprovedTube](https://github.com/code-charity/youtube)** · YouTube extension with 350+ tweaks for playback, UI, and discovery · `JavaScript` `CSS`
-- **[Alexandrie](https://github.com/Smaug6739/Alexandrie)** · Open-source offline-first knowledge management platform · `Vue` `TypeScript` `Go`
 
 ## 🏢 Organizations
 
