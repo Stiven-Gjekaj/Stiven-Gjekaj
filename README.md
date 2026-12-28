@@ -6,7 +6,7 @@
 
 ### *"If it's a black box, I want to see inside it."*
 
-Hi, I'm Stiven, an **Electronics Engineering student** at the Polytechnic University of Tirana and the founder of **[Paper Trail Development](https://github.com/ThePaperTrailTeam)**, an indie studio making games, mods, and stories.
+Hi, I'm Stiven, an **Electronics Engineering student** at the Polytechnic University of Tirana.
 
 I build the tools I wish existed: disk utilities, decompilers, emulators, reading and streaming apps, and new software for hardware everyone else gave up on, like a 2011 iPhone. Most of it runs offline, on every OS I can reach, with **no server and no account**.
 

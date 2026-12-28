@@ -2,7 +2,7 @@
 
 [Profile](README.md) · [Projects](PROJECTS.md) · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · **Info**
 
-I'm Stiven Gjekaj, an Electronics Engineering student at the Polytechnic University of Tirana (UPT) and the founder of Paper Trail Development.
+I'm Stiven Gjekaj, an Electronics Engineering student at the Polytechnic University of Tirana (UPT).
 
 ## 👋 About Me
 
