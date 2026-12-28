@@ -1,5 +1,6 @@
-"""Build the tech stack icon wall in assets/stack/, and the Engines & Tools
-rows of the Paper Trail Development README in assets/papertrail/.
+"""Build the small tech icons in assets/tech/, the header icons in assets/icons/,
+and the Engines & Tools rows of the Paper Trail Development README in
+assets/papertrail/.
 
 Each image is one SVG in the style of skillicons.dev: 256px rounded tiles,
 shown at 48px, 300 units apart. Icons skillicons does not have are drawn
@@ -9,8 +10,8 @@ Usage, from the repository root:
 
     python3 scripts/build_stack.py
 
-Edit COLUMNS below to change the stack, then commit the files it writes in
-assets/stack/, assets/papertrail/, assets/icons/ and assets/tech/.
+Edit TECH below to add an icon, then commit the files it writes in
+assets/tech/, assets/icons/ and assets/papertrail/.
 Only the Python standard library is needed. It downloads icons from
 skillicons.dev and cdn.simpleicons.org, and reads the vendored logos in
 assets/icons/src/.
@@ -24,36 +25,22 @@ import urllib.request
 import zlib
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent.parent / "assets" / "stack"
-SRC = Path(__file__).resolve().parent.parent / "assets" / "icons" / "src"  # vendored logos
-
-# Each column: a name for it -> icons, top to bottom. Names are skillicons
-# ids, or one of the custom tiles defined further down.
-# The tech stack is one wall of icons: columns of four related tiles, side by
-# side, with no labels. A skill needs no featured project to be here. The other
-# tiles stay defined below, so one can move into a column.
-COLUMNS = {
-    "rust": ["rust", "slint", "wgpu", "wasm"],
-    "c": ["c", "cpp", "lua", "riscv"],
-    "apple": ["swift", "swiftui", "objc", "theos"],
-    "android": ["kotlin", "compose", "android", "vlc"],
-    "web": ["ts", "react", "vite", "electron"],
-    "python": ["python", "go", "whisper", "ffmpeg"],
-    "backend": ["sqlite", "redis", "docker", "githubactions"],
-    "platforms": ["windows", "apple", "linux", "bash"],
-}
+ASSETS = Path(__file__).resolve().parent.parent / "assets"
+SRC = ASSETS / "icons" / "src"  # vendored logos
 
 # The Engines & Tools rows of the Paper Trail Development profile README.
 # They are written to assets/papertrail/, and that README links to them here.
-STUDIO_OUT = OUT.parent / "papertrail"
+STUDIO_OUT = ASSETS / "papertrail"
 STUDIO_ROWS = {
     "engines": ["unity", "godot", "fabric", "melonloader", "opengles", "sdl"],
     "languages": ["cs", "c", "cpp", "objc", "java", "rust", "ts", "python", "lua"],
     "tools": ["blender", "git", "githubactions", "gradle", "cmake", "vite", "trello", "xcode", "theos"],
 }
 
-# The small icons on the project lines of PROJECTS.md, one file each in assets/tech/.
-TECH_OUT = OUT.parent / "tech"
+# The small icons on the lines of PROJECTS.md and INFO.md, one file each in
+# assets/tech/. Names are skillicons ids, or one of the custom tiles defined
+# further down.
+TECH_OUT = ASSETS / "tech"
 TECH = [
     "rust", "slint", "sqlite", "wgpu", "wasm", "riscv", "ts", "js",
     "swift", "swiftui", "kotlin", "compose", "python", "astro", "react", "vite",
@@ -453,19 +440,6 @@ def tile_of(name):
     return CUSTOM[name]() if name in CUSTOM else skillicon(name)
 
 
-def wall(columns, step_x=400):
-    """Columns of tiles as one SVG: 300 units apart down a column, and `step_x`
-    apart across, so the gap between columns is wider than inside one."""
-    tall = max(len(c) for c in columns)
-    vw, vh = (len(columns) - 1) * step_x + 256, tall * 300 - 44
-    parts = "".join(
-        f'<g transform="translate({i * step_x}, {j * 300})">{tile_of(n)}</g>'
-        for i, col in enumerate(columns) for j, n in enumerate(col))
-    return (f'<svg width="{vw * 48 / 256:g}" height="{vh * 48 / 256:g}" viewBox="0 0 {vw} {vh}" fill="none" '
-            'xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-            f'version="1.1">{parts}</svg>')
-
-
 def row(names):
     vw = len(names) * 300 - 44
     parts = "".join(
@@ -477,14 +451,11 @@ def row(names):
 
 
 if __name__ == "__main__":
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "wall.svg").write_text(wall(list(COLUMNS.values())))
-    print("assets/stack/wall.svg: " + " | ".join(", ".join(c) for c in COLUMNS.values()))
     STUDIO_OUT.mkdir(parents=True, exist_ok=True)
     for key, names in STUDIO_ROWS.items():
         (STUDIO_OUT / f"{key}.svg").write_text(row(names))
         print(f"assets/papertrail/{key}.svg: {', '.join(names)}")
-    icons = OUT.parent / "icons"
+    icons = ASSETS / "icons"
     icons.mkdir(parents=True, exist_ok=True)
     singles = [(icons / f"{key}.svg", make) for key, make in HEADER.items()]
     TECH_OUT.mkdir(parents=True, exist_ok=True)
@@ -493,4 +464,4 @@ if __name__ == "__main__":
         path.write_text(
             '<svg width="48" height="48" viewBox="0 0 256 256" fill="none" '
             f'xmlns="http://www.w3.org/2000/svg">{make()}</svg>')
-        print(path.relative_to(OUT.parent.parent))
+        print(path.relative_to(ASSETS.parent))

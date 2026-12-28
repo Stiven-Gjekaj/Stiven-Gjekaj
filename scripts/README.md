@@ -40,12 +40,11 @@ body. Run it by hand from **Actions > Sync versions > Run workflow**.
 python3 scripts/build_stack.py
 ```
 
-- Builds the tech stack wall in `assets/stack/wall.svg` and the header icons
-  in `assets/icons/`.
-- `COLUMNS` at the top of the script sets the wall: columns of four related
-  tiles, side by side, with no labels. A skill does not need a featured
-  project to be on the wall.
-- A name in `COLUMNS` is a [skillicons.dev](https://skillicons.dev) id, or a key
+- Builds the small tech icons in `assets/tech/` and the header icons in
+  `assets/icons/`.
+- `TECH` lists the icons on the lines of `PROJECTS.md` and `INFO.md`. Tech with
+  no logo stays a text tag on the line.
+- A name in `TECH` is a [skillicons.dev](https://skillicons.dev) id, or a key
   of `CUSTOM` further down. For an icon skillicons does not have, add it to
   `CUSTOM` first: `glyph_tile` draws one from its Simple Icons name. A name in
   neither place stops the build with an error.
@@ -53,9 +52,6 @@ python3 scripts/build_stack.py
   Cydia and SideStore icons, which no page shows now. The Gmail and
   LinkedIn icons are not in it, because the README loads them from
   skillicons.dev.
-- `TECH` lists the small icons on the project lines of `PROJECTS.md`, one file
-  each in `assets/tech/`. The names work as in `COLUMNS`. Tech with no logo
-  stays a text tag on the line.
 - Also builds the Engines & Tools rows of the Paper Trail Development README
   in `assets/papertrail/`, from `STUDIO_ROWS`. That README links to them here,
   so a rebuild updates it too.
@@ -63,6 +59,4 @@ python3 scripts/build_stack.py
   neither has are kept in `assets/icons/src/`, with the source of each one in
   a comment next to the function that draws it.
 
-Run it after changing `COLUMNS` or a logo, then commit the files it writes and
-update the alt text of the wall image in `INFO.md`, which lists every tile by
-name.
+Run it after changing `TECH` or a logo, then commit the files it writes.
