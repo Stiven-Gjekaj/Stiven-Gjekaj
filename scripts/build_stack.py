@@ -54,7 +54,12 @@ STUDIO_ROWS = {
 
 # The small icons on the project lines of PROJECTS.md, one file each in assets/tech/.
 TECH_OUT = OUT.parent / "tech"
-TECH = ["rust", "slint", "sqlite"]
+TECH = [
+    "rust", "slint", "sqlite", "wgpu", "wasm", "riscv", "ts", "js",
+    "swift", "swiftui", "kotlin", "compose", "python", "astro", "react", "vite",
+    "tailwind", "go", "vlc", "ffmpeg", "objc", "bash", "onnx", "whisper",
+    "docker", "qt", "electron", "cpp", "postgres", "prometheus",
+]
 
 DARK = "#242938"  # the dark tile colour skillicons uses
 
