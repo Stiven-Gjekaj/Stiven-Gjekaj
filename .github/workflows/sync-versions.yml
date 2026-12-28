@@ -1,6 +1,6 @@
 name: Sync versions
 
-# Once a day, set each project's version in README.md and PROJECTS.md to its latest release.
+# Once a day, set each project's version in PROJECTS.md to its latest release.
 on:
   schedule:
     - cron: "17 6 * * *"

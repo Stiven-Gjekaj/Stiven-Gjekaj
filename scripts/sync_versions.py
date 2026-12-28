@@ -1,5 +1,4 @@
-"""Sync the version tags in README.md and PROJECTS.md with each project's latest
-GitHub release.
+"""Sync the version tags in PROJECTS.md with each project's latest GitHub release.
 
 A project line ends with its version, such as `v1.2`. The tag is vX.Y when the
 patch is 0, and the full tag otherwise. A tag that is already shown in full,
@@ -10,7 +9,7 @@ Projects with no release are left alone.
 
 It also keeps the act and chapter counts of the Soultale line in step with
 the OPDS catalog of readsoultale.com. The book lines, Soultale and the
-edition tags, moved to the Paper Trail Development README, so on this README
+edition tags, moved to the Paper Trail Development README, so on this page
 both steps find nothing to change and are kept for a book line added back.
 
 Usage, from the repository root:
@@ -18,9 +17,8 @@ Usage, from the repository root:
     python3 scripts/sync_versions.py
 
 Set GITHUB_TOKEN to raise the API rate limit. Only the Python standard
-library is needed. It prints each change and writes the files in place.
+library is needed. It prints each change and writes PROJECTS.md in place.
 """
-import functools
 import json
 import os
 import re
@@ -30,7 +28,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = [ROOT / "README.md", ROOT / "PROJECTS.md"]
+FILES = [ROOT / "PROJECTS.md"]
 OWNER = "Stiven-Gjekaj"
 
 LINE = re.compile(rf"^- \*\*.*?\[(?P<name>[^\]]+)\]\(https://github\.com/{OWNER}/(?P<slug>[^)/]+)\)\*\*.*$")
@@ -61,7 +59,6 @@ def api(path):
         time.sleep(2 * (attempt + 1))
 
 
-@functools.cache  # a project can be in both files, so ask for it once
 def latest(slug):
     """The tag of the latest full release, else of the newest pre-release, or None."""
     release = api(f"{slug}/releases/latest")

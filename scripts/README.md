@@ -1,6 +1,6 @@
 # Scripts
 
-Two small tools keep the profile README current. Both need only the Python
+Two small tools keep the profile pages current. Both need only the Python
 standard library and run from the repository root.
 
 ## sync_versions.py
@@ -9,7 +9,7 @@ standard library and run from the repository root.
 python3 scripts/sync_versions.py
 ```
 
-- Works on `README.md` and `PROJECTS.md`.
+- Works on `PROJECTS.md`.
 - Sets the version tag at the end of each project line to that project's
   latest GitHub release. Projects owned by someone else are skipped.
 - Writes `vX.Y` when the patch is 0, and the full tag otherwise. A tag that
