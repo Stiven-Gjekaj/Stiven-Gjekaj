@@ -1,3 +1,5 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=120&section=header)
+
 # Projects
 
 [Profile](README.md) · **Projects** · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · [Info](INFO.md)
@@ -70,3 +72,5 @@ All 35 of my public projects, grouped by what they do. The games and mods I make
 - **[MiruScriptX](https://github.com/Stiven-Gjekaj/MiruScriptX)** · Scripting language written from scratch, compiled to bytecode for a stack virtual machine · `Rust` `v2.1`
 - **[GoQuorra](https://github.com/Stiven-Gjekaj/GoQuorra)** · Job queue for Go that keeps a job safe when its worker dies · `Go` `PostgreSQL`
 - **[saltworks](https://github.com/Stiven-Gjekaj/saltworks)** · Nine mods for Claude Code: themes, guards, a style linter, and status bands · `TypeScript`
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:000000&height=120&section=footer)

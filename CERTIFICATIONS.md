@@ -1,3 +1,5 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=120&section=header)
+
 # Certifications
 
 [Profile](README.md) · [Projects](PROJECTS.md) · [Contributions](CONTRIBUTIONS.md) · **Certifications** · [Info](INFO.md)
@@ -27,3 +29,5 @@ All 12 of my certifications. Each one links to its badge on [Credly](https://www
 ## 🍃 MongoDB
 
 - **[MongoDB Overview](https://www.credly.com/badges/b7050666-bbd3-4f62-81c8-28c1ffbf5cfe)** · The document model, schema design, and how MongoDB handles scaling and high availability · `Foundational`
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:000000&height=120&section=footer)

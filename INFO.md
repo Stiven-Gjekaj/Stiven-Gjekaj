@@ -1,3 +1,5 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=120&section=header)
+
 # Info
 
 [Profile](README.md) · [Projects](PROJECTS.md) · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · **Info**
@@ -28,3 +30,5 @@ I'm Stiven Gjekaj, an Electronics Engineering student at the Polytechnic Univers
 ## ⚡ The Tech Stack
 
 <img src="assets/stack/wall.svg" alt="Rust, Slint, wgpu, WebAssembly, C, C++, Lua, RISC-V, Swift, SwiftUI, Objective-C, Theos, Kotlin, Jetpack Compose, Android, VLC, TypeScript, React, Vite, Electron, Python, Go, Whisper, FFmpeg, SQLite, Redis, Docker, GitHub Actions, Windows, Apple, Linux, Bash" />
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:000000&height=120&section=footer)
