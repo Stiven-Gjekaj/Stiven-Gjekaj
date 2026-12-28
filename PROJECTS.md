@@ -4,7 +4,7 @@
 
 [Profile](README.md) · **Projects** · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · [Info](INFO.md)
 
-All 37 of my public projects, grouped by what they do. The games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
+All 38 of my public projects, grouped by what they do. The games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
 
 **Getting the iPhone and iPad apps**
 
@@ -46,6 +46,7 @@ All 37 of my public projects, grouped by what they do. The games and mods I make
 - **[Groovelet](https://github.com/Stiven-Gjekaj/Groovelet)** · Gapless music player for the iPhone 4S that plays FLAC, Opus, and more, on [Cydia](https://stiven-gjekaj.github.io/cydia/) · `Objective-C` `v1.0.2`
 - **[ZettaLite](https://github.com/Stiven-Gjekaj/ZettaLite)** · ZettaStream for the iPhone 4S, with FFmpeg on the phone, on [Cydia](https://stiven-gjekaj.github.io/cydia/) · `Objective-C` `v1.1`
 - **[RecTunnelX](https://github.com/Stiven-Gjekaj/RecTunnelX)** · Sends the screen of an iPhone 4S to OBS over USB or Wi-Fi, encoded in hardware, on [Cydia](https://stiven-gjekaj.github.io/cydia/) · `Objective-C` `v1.0`
+- **[Armature](https://github.com/Stiven-Gjekaj/Armature)** · Developer kit for building iOS 6 apps on a modern Mac, with modern HTTPS and FFmpeg · `Objective-C` `Shell` `FFmpeg`
 
 ## 🗓️ Everyday Apps
 
