@@ -4,7 +4,7 @@
 
 [Profile](README.md) · **Projects** · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · [Info](INFO.md)
 
-All 35 of my public projects, grouped by what they do. The games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
+All 37 of my public projects, grouped by what they do. The games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
 
 **Getting the iPhone and iPad apps**
 
@@ -16,7 +16,7 @@ All 35 of my public projects, grouped by what they do. The games and mods I make
 - **[Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and hash-verifies bootable USB drives, from Linux images to real Windows installers · `Rust` `Slint` `v3.4.1`
 - **[OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Reads the health of every disk, even ones with no SMART, and tests, formats, and erases them · `Rust` `Slint` `v1.1`
 - **[AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command on all three · `Rust` `CLI` `v1.0`
-- **[AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities)** · 20 small fixes that helped once, as one command · `Rust` `CLI` `v2026.12`
+- **[AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities)** · 20 small fixes that helped once, as one command · `Rust` `CLI` `v2026.12.1`
 
 ## 🔬 Reverse Engineering and Emulation
 
@@ -54,6 +54,7 @@ All 35 of my public projects, grouped by what they do. The games and mods I make
 - **[Polytechnium](https://github.com/Stiven-Gjekaj/polytechnium)** · Timetable, grades, exams, and deadlines for students of the Polytechnic University of Tirana, on [SideStore](https://stiven-gjekaj.github.io/sidestore-source/) · `Swift` `v2.0.1`
 - **[HotDogStand](https://github.com/Stiven-Gjekaj/HotDogStand)** · Ticket manager on your own computer, with the look of Windows 7 · `Rust` `Slint` `v1.0`
 - **[BitSmith](https://github.com/Stiven-Gjekaj/BitSmith)** · Ten file tools that run fully in your browser, such as convert, crop, and PDF · `TypeScript`
+- **[Provo](https://github.com/Stiven-Gjekaj/provo)** · Checks a used phone or laptop [in the browser](https://stiven-gjekaj.github.io/provo/) before you buy it, with a report at the end · `JavaScript`
 
 ## 🎮 Games and Mods
 
@@ -70,6 +71,7 @@ All 35 of my public projects, grouped by what they do. The games and mods I make
 
 - **[IOloom](https://github.com/Stiven-Gjekaj/IOloom)** · Keeps a machine's electrical schematic and PLC program in one project, linked by one signal list · `TypeScript` `PLC` `v1.5`
 - **[MiruScriptX](https://github.com/Stiven-Gjekaj/MiruScriptX)** · Scripting language written from scratch, compiled to bytecode for a stack virtual machine · `Rust` `v2.1`
+- **[Bevelry](https://github.com/Stiven-Gjekaj/Bevelry)** · Retro desktop widgets for Slint apps, with an Aero theme and a Windows 98 theme · `Slint` `Rust`
 - **[GoQuorra](https://github.com/Stiven-Gjekaj/GoQuorra)** · Job queue for Go that keeps a job safe when its worker dies · `Go` `PostgreSQL`
 - **[saltworks](https://github.com/Stiven-Gjekaj/saltworks)** · Nine mods for Claude Code: themes, guards, a style linter, and status bands · `TypeScript`
 
