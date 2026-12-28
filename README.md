@@ -26,6 +26,9 @@ Hi, I'm Stiven, an **Electronics Engineering student** at the Polytechnic Univer
 <a href="https://ko-fi.com/stivengjekaj">
 <img src="assets/icons/kofi.svg" alt="Ko-fi"/>
 </a>
+<a href="https://github.com/ThePaperTrailTeam">
+<img src="assets/icons/papertrail.svg" alt="Paper Trail Development"/>
+</a>
 
 </div>
 

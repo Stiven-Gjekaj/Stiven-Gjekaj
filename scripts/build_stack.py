@@ -430,8 +430,14 @@ def credly():
     return glyph_tile("credly", "#FF6B00", scale=9.0)
 
 
+def papertrail():
+    # Paper Trail Development's own PT mark (from its GitHub avatar), in white on the dark tile.
+    return tile(DARK, embedded("papertrail-mark.png", "png", 34, 34, 188)).replace(
+        "<svg ", '<svg xmlns:xlink="http://www.w3.org/1999/xlink" ', 1)
+
+
 # The header icons, and the Cydia and SideStore icons, which no page shows now.
-HEADER = {"credly": credly, "kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
+HEADER = {"credly": credly, "papertrail": papertrail, "kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
 
 
 def tile_of(name):
