@@ -26,7 +26,7 @@ All 38 of my public projects, grouped by what they do. The games and mods I make
 
 ## 📖 Reading and Books
 
-- **[Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Calm manga, comic, and novel reader for iPhone and iPad, on [SideStore](https://stiven-gjekaj.github.io/sidestore-source/) · <img src="assets/tech/swift.svg" height="20" align="absmiddle" alt="Swift" title="Swift"/>&nbsp;<img src="assets/tech/swiftui.svg" height="20" align="absmiddle" alt="SwiftUI" title="SwiftUI"/> `v3.0.0`
+- **[Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Calm manga, comic, and novel reader for iPhone and iPad, on [SideStore](https://stiven-gjekaj.github.io/sidestore-source/) · <img src="assets/tech/swift.svg" height="20" align="absmiddle" alt="Swift" title="Swift"/>&nbsp;<img src="assets/tech/swiftui.svg" height="20" align="absmiddle" alt="SwiftUI" title="SwiftUI"/> `v3.1.0`
 - **[Moekoma](https://github.com/Stiven-Gjekaj/Moekoma)** · Asabunko for Android and e-ink readers · <img src="assets/tech/kotlin.svg" height="20" align="absmiddle" alt="Kotlin" title="Kotlin"/>&nbsp;<img src="assets/tech/compose.svg" height="20" align="absmiddle" alt="Compose" title="Compose"/> `v2.1`
 - **[OpenBook](https://github.com/Stiven-Gjekaj/OpenBook)** · Turns a book into an audiobook, with a voice for each character · <img src="assets/tech/python.svg" height="20" align="absmiddle" alt="Python" title="Python"/>
 - **[Markdown to Wattpad](https://github.com/Stiven-Gjekaj/markdown-to-wattpad)** · Turns Markdown chapters into text for Wattpad · <img src="assets/tech/ts.svg" height="20" align="absmiddle" alt="TypeScript" title="TypeScript"/>&nbsp;<img src="assets/tech/astro.svg" height="20" align="absmiddle" alt="Astro" title="Astro"/>
