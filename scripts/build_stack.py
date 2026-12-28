@@ -10,7 +10,7 @@ Usage, from the repository root:
     python3 scripts/build_stack.py
 
 Edit COLUMNS below to change the stack, then commit the files it writes in
-assets/stack/, assets/papertrail/ and assets/icons/.
+assets/stack/, assets/papertrail/, assets/icons/ and assets/tech/.
 Only the Python standard library is needed. It downloads icons from
 skillicons.dev and cdn.simpleicons.org, and reads the vendored logos in
 assets/icons/src/.
@@ -51,6 +51,10 @@ STUDIO_ROWS = {
     "languages": ["cs", "c", "cpp", "objc", "java", "rust", "ts", "python", "lua"],
     "tools": ["blender", "git", "githubactions", "gradle", "cmake", "vite", "trello", "xcode", "theos"],
 }
+
+# The small icons on the project lines of PROJECTS.md, one file each in assets/tech/.
+TECH_OUT = OUT.parent / "tech"
+TECH = ["rust", "slint", "sqlite"]
 
 DARK = "#242938"  # the dark tile colour skillicons uses
 
@@ -477,8 +481,11 @@ if __name__ == "__main__":
         print(f"assets/papertrail/{key}.svg: {', '.join(names)}")
     icons = OUT.parent / "icons"
     icons.mkdir(parents=True, exist_ok=True)
-    for key, make in HEADER.items():
-        (icons / f"{key}.svg").write_text(
+    singles = [(icons / f"{key}.svg", make) for key, make in HEADER.items()]
+    TECH_OUT.mkdir(parents=True, exist_ok=True)
+    singles += [(TECH_OUT / f"{name}.svg", lambda name=name: tile_of(name)) for name in TECH]
+    for path, make in singles:
+        path.write_text(
             '<svg width="48" height="48" viewBox="0 0 256 256" fill="none" '
             f'xmlns="http://www.w3.org/2000/svg">{make()}</svg>')
-        print(f"assets/icons/{key}.svg")
+        print(path.relative_to(OUT.parent.parent))
