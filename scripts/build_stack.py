@@ -52,6 +52,7 @@ TECH = [
     "swift", "swiftui", "kotlin", "compose", "python", "astro", "react", "vite",
     "tailwind", "go", "vlc", "ffmpeg", "objc", "bash", "onnx", "whisper",
     "docker", "qt", "electron", "cpp", "postgres", "prometheus",
+    "dart", "flutter",
 ]
 
 DARK = "#242938"  # the dark tile colour skillicons uses
