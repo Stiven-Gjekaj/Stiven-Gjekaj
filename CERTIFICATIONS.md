@@ -4,7 +4,7 @@
 
 [Profile](README.md) · [Projects](PROJECTS.md) · [Contributions](CONTRIBUTIONS.md) · **Certifications** · [Info](INFO.md)
 
-All 14 of my certifications. Each one links to its badge on [Credly](https://www.credly.com/users/stiven-gjekaj), where it can be verified.
+All 15 of my certifications. Each one links to its badge on [Credly](https://www.credly.com/users/stiven-gjekaj), where it can be verified.
 
 ## 🐧 The Linux Foundation
 
@@ -12,6 +12,7 @@ All 14 of my certifications. Each one links to its badge on [Credly](https://www
 - **[RT-Thread RTOS on RISC-V](https://www.credly.com/badges/8719f6a3-e052-42c9-992a-164136b10eea)** · Adapts the RT-Thread real-time OS to RISC-V microcontrollers, with multi-threaded programs and device drivers · `LFD123` `Intermediate`
 - **[Linux Kernel Development](https://www.credly.com/badges/3c7c83c0-24a7-4c3f-9251-7e6923301fae)** · Building and installing a kernel, writing and testing patches, and sending them to the kernel community · `LFD103` `Foundational`
 - **[Introduction to RISC-V](https://www.credly.com/badges/cb0d0efd-9cc6-47b7-ba7d-cf7702970e60)** · How the RISC-V architecture differs from others, and writing and analyzing its assembly language · `LFD110` `Foundational`
+- **[Software Engineering for Embedded Systems](https://www.credly.com/badges/b039b33c-3e73-4335-94ed-dcfe31d11b31)** · The skills, processes, and standards behind reliable, safe, and secure embedded software · `LFD116` `Foundational`
 - **[Getting Started with Rust](https://www.credly.com/badges/07f56f17-1706-48db-b5b8-fc716ea2dba3)** · Rust's main features, how it works with other languages, and building projects with Cargo · `LFEL1002` `Foundational`
 - **[Introduction to Linux](https://www.credly.com/badges/cb784460-6d3b-4fcb-88aa-6ec701923956)** · The command line, system startup, networking, scripting, and local security across the major distributions · `LFS101` `Foundational`
 - **[Cybersecurity Essentials](https://www.credly.com/badges/1a947d67-69e4-4082-8f22-2d59a9e9e8a2)** · Protecting personal and work information online, and what to do after a data breach · `LFC108` `Foundational`
