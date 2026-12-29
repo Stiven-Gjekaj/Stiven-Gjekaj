@@ -1,5 +1,6 @@
 """Build the small tech icons in assets/tech/, the header icons in assets/icons/,
-and the small icons of the Paper Trail Development pages in assets/papertrail/.
+and the small icons and the Engines & Tools rows of the Paper Trail Development
+pages in assets/papertrail/.
 
 Each image is one SVG in the style of skillicons.dev: 256px rounded tiles,
 shown at 48px, 300 units apart. Icons skillicons does not have are drawn
@@ -27,14 +28,19 @@ from pathlib import Path
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 SRC = ASSETS / "icons" / "src"  # vendored logos
 
-# The small icons on PROJECTS.md and INFO.md of the Paper Trail Development
-# profile, one file each in assets/papertrail/. Those pages link to them here.
+# The Paper Trail Development profile links to these images here. STUDIO_ROWS
+# are the Engines & Tools rows of its INFO.md. STUDIO are the small icons on the
+# lines of its PROJECTS.md, one file each.
 STUDIO_OUT = ASSETS / "papertrail"
+STUDIO_ROWS = {
+    "engines": ["unity", "godot", "fabric", "melonloader", "opengles", "sdl"],
+    "languages": ["cs", "c", "cpp", "objc", "java", "rust", "ts", "python", "lua"],
+    "tools": ["blender", "git", "githubactions", "gradle", "cmake", "vite", "trello", "xcode", "theos"],
+}
 STUDIO = [
-    "unity", "godot", "fabric", "melonloader", "opengles", "sdl",
+    "godot", "fabric", "melonloader", "opengles", "sdl",
     "minecraft", "discord", "gamemakerstudio", "dotnet", "sadconsole",
-    "cs", "c", "cpp", "objc", "java", "rust", "ts", "python", "lua",
-    "blender", "git", "githubactions", "gradle", "cmake", "vite", "trello", "xcode", "theos",
+    "cs", "c", "objc", "java", "rust", "ts",
 ]
 
 # The small icons on the lines of PROJECTS.md and INFO.md, one file each in
@@ -448,13 +454,26 @@ def tile_of(name):
     return CUSTOM[name]() if name in CUSTOM else skillicon(name)
 
 
+def row(names):
+    vw = len(names) * 300 - 44
+    parts = "".join(
+        f'<g transform="translate({i * 300}, 0)">{tile_of(n)}</g>'
+        for i, n in enumerate(names))
+    return (f'<svg width="{vw * 48 / 256:g}" height="48" viewBox="0 0 {vw} 256" fill="none" '
+            'xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
+            f'version="1.1">{parts}</svg>')
+
+
 if __name__ == "__main__":
+    STUDIO_OUT.mkdir(parents=True, exist_ok=True)
+    for key, names in STUDIO_ROWS.items():
+        (STUDIO_OUT / f"{key}.svg").write_text(row(names))
+        print(f"assets/papertrail/{key}.svg: {', '.join(names)}")
     icons = ASSETS / "icons"
     icons.mkdir(parents=True, exist_ok=True)
     singles = [(icons / f"{key}.svg", make) for key, make in HEADER.items()]
     TECH_OUT.mkdir(parents=True, exist_ok=True)
     singles += [(TECH_OUT / f"{name}.svg", lambda name=name: tile_of(name)) for name in TECH]
-    STUDIO_OUT.mkdir(parents=True, exist_ok=True)
     singles += [(STUDIO_OUT / f"{name}.svg", lambda name=name: tile_of(name)) for name in STUDIO]
     for path, make in singles:
         body = make()
