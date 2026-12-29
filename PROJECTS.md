@@ -13,7 +13,7 @@ All 40 of my public projects, grouped by what they do. The games and mods I make
 
 ## 💽 Disks and System Tools
 
-- **[Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and verifies bootable USB drives, for Linux and Windows · <img src="assets/tech/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/>&nbsp;<img src="assets/tech/slint.svg" height="20" align="absmiddle" alt="Slint" title="Slint"/> `Assembly` `v3.4.1`
+- **[Burnout](https://github.com/Stiven-Gjekaj/burnout)** · Writes and verifies bootable USB drives, for Linux and Windows · <img src="assets/tech/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/>&nbsp;<img src="assets/tech/slint.svg" height="20" align="absmiddle" alt="Slint" title="Slint"/> `Assembly` `v3.4.2`
 - **[OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo)** · Reads the health of every disk, and tests, formats, and erases it · <img src="assets/tech/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/>&nbsp;<img src="assets/tech/slint.svg" height="20" align="absmiddle" alt="Slint" title="Slint"/>&nbsp;<img src="assets/tech/sqlite.svg" height="20" align="absmiddle" alt="SQLite" title="SQLite"/> `v1.1`
 - **[AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools)** · 35 tools that one OS has and the others lack, as one command · <img src="assets/tech/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/> `CLI` `v1.0`
 - **[AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities)** · 20 small fixes that helped once, as one command · <img src="assets/tech/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/> `CLI` `v2026.12.1`
