@@ -4,7 +4,7 @@
 
 [Profile](README.md) · **Projects** · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · [Info](INFO.md)
 
-All 38 of my public projects, grouped by what they do. The games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
+All 39 of my public projects, grouped by what they do. The games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
 
 **Getting the iPhone and iPad apps**
 
@@ -56,6 +56,7 @@ All 38 of my public projects, grouped by what they do. The games and mods I make
 - **[HotDogStand](https://github.com/Stiven-Gjekaj/HotDogStand)** · Ticket manager with the look of Windows 7 · <img src="assets/tech/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/>&nbsp;<img src="assets/tech/slint.svg" height="20" align="absmiddle" alt="Slint" title="Slint"/>&nbsp;<img src="assets/tech/sqlite.svg" height="20" align="absmiddle" alt="SQLite" title="SQLite"/> `v1.0`
 - **[BitSmith](https://github.com/Stiven-Gjekaj/BitSmith)** · Ten file tools that run fully in your browser · <img src="assets/tech/ts.svg" height="20" align="absmiddle" alt="TypeScript" title="TypeScript"/>&nbsp;<img src="assets/tech/react.svg" height="20" align="absmiddle" alt="React" title="React"/>&nbsp;<img src="assets/tech/astro.svg" height="20" align="absmiddle" alt="Astro" title="Astro"/>&nbsp;<img src="assets/tech/tailwind.svg" height="20" align="absmiddle" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;<img src="assets/tech/onnx.svg" height="20" align="absmiddle" alt="ONNX" title="ONNX"/>
 - **[Provo](https://github.com/Stiven-Gjekaj/provo)** · Checks a used phone or laptop [in the browser](https://stiven-gjekaj.github.io/provo/) before you buy it · <img src="assets/tech/js.svg" height="20" align="absmiddle" alt="JavaScript" title="JavaScript"/>
+- **[Rekta](https://github.com/Stiven-Gjekaj/rekta)** · Makes QR codes with no redirect, and checks them, [in the browser](https://stiven-gjekaj.github.io/rekta/) · <img src="assets/tech/js.svg" height="20" align="absmiddle" alt="JavaScript" title="JavaScript"/>&nbsp;<img src="assets/tech/wasm.svg" height="20" align="absmiddle" alt="WebAssembly" title="WebAssembly"/>
 
 ## 🎮 Games and Mods
 
