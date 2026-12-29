@@ -1,6 +1,5 @@
 """Build the small tech icons in assets/tech/, the header icons in assets/icons/,
-and the Engines & Tools rows of the Paper Trail Development README in
-assets/papertrail/.
+and the small icons of the Paper Trail Development pages in assets/papertrail/.
 
 Each image is one SVG in the style of skillicons.dev: 256px rounded tiles,
 shown at 48px, 300 units apart. Icons skillicons does not have are drawn
@@ -28,14 +27,15 @@ from pathlib import Path
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 SRC = ASSETS / "icons" / "src"  # vendored logos
 
-# The Engines & Tools rows of the Paper Trail Development profile README.
-# They are written to assets/papertrail/, and that README links to them here.
+# The small icons on PROJECTS.md and INFO.md of the Paper Trail Development
+# profile, one file each in assets/papertrail/. Those pages link to them here.
 STUDIO_OUT = ASSETS / "papertrail"
-STUDIO_ROWS = {
-    "engines": ["unity", "godot", "fabric", "melonloader", "opengles", "sdl"],
-    "languages": ["cs", "c", "cpp", "objc", "java", "rust", "ts", "python", "lua"],
-    "tools": ["blender", "git", "githubactions", "gradle", "cmake", "vite", "trello", "xcode", "theos"],
-}
+STUDIO = [
+    "unity", "godot", "fabric", "melonloader", "opengles", "sdl",
+    "minecraft", "discord", "gamemakerstudio", "dotnet", "sadconsole",
+    "cs", "c", "cpp", "objc", "java", "rust", "ts", "python", "lua",
+    "blender", "git", "githubactions", "gradle", "cmake", "vite", "trello", "xcode", "theos",
+]
 
 # The small icons on the lines of PROJECTS.md and INFO.md, one file each in
 # assets/tech/. Names are skillicons ids, or one of the custom tiles defined
@@ -206,6 +206,13 @@ def melonloader():
     return tile("#FFFFFF", embedded("melonloader-icon.png", "png", 28, 28, 200))
 
 
+def sadconsole():
+    # SadConsole's own package icon (from the SadConsole repository), clipped to the tile shape.
+    return ('<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">'
+            '<defs><clipPath id="sadconsole-tile"><rect width="256" height="256" rx="60"/></clipPath></defs>'
+            f'{embedded("sadconsole-icon.png", "png", 0, 0, 256, clip="sadconsole-tile")}</svg>')
+
+
 def fabric():
     # Fabric's own logo (from fabricmc.net), pixel for pixel, on the dark tile.
     return tile(DARK, pixel_art(SRC / "fabric-logo.png", 180))
@@ -307,6 +314,7 @@ def compose():
 CUSTOM = {
     "minecraft": minecraft,
     "fabric": fabric,
+    "sadconsole": sadconsole,
     "melonloader": melonloader,
     "android": android,
     "swiftui": swiftui,
@@ -440,28 +448,19 @@ def tile_of(name):
     return CUSTOM[name]() if name in CUSTOM else skillicon(name)
 
 
-def row(names):
-    vw = len(names) * 300 - 44
-    parts = "".join(
-        f'<g transform="translate({i * 300}, 0)">{tile_of(n)}</g>'
-        for i, n in enumerate(names))
-    return (f'<svg width="{vw * 48 / 256:g}" height="48" viewBox="0 0 {vw} 256" fill="none" '
-            'xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-            f'version="1.1">{parts}</svg>')
-
-
 if __name__ == "__main__":
-    STUDIO_OUT.mkdir(parents=True, exist_ok=True)
-    for key, names in STUDIO_ROWS.items():
-        (STUDIO_OUT / f"{key}.svg").write_text(row(names))
-        print(f"assets/papertrail/{key}.svg: {', '.join(names)}")
     icons = ASSETS / "icons"
     icons.mkdir(parents=True, exist_ok=True)
     singles = [(icons / f"{key}.svg", make) for key, make in HEADER.items()]
     TECH_OUT.mkdir(parents=True, exist_ok=True)
     singles += [(TECH_OUT / f"{name}.svg", lambda name=name: tile_of(name)) for name in TECH]
+    STUDIO_OUT.mkdir(parents=True, exist_ok=True)
+    singles += [(STUDIO_OUT / f"{name}.svg", lambda name=name: tile_of(name)) for name in STUDIO]
     for path, make in singles:
+        body = make()
+        # An embedded image needs the xlink namespace, which tile() does not declare.
+        xlink = ' xmlns:xlink="http://www.w3.org/1999/xlink"' if "xlink:" in body and "xmlns:xlink" not in body else ""
         path.write_text(
             '<svg width="48" height="48" viewBox="0 0 256 256" fill="none" '
-            f'xmlns="http://www.w3.org/2000/svg">{make()}</svg>')
+            f'xmlns="http://www.w3.org/2000/svg"{xlink}>{body}</svg>')
         print(path.relative_to(ASSETS.parent))
