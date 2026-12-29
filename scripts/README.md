@@ -52,11 +52,11 @@ python3 scripts/build_stack.py
   Cydia and SideStore icons, which no page shows now. The Gmail and
   LinkedIn icons are not in it, because the README loads them from
   skillicons.dev.
-- Also builds the Engines & Tools rows of the Paper Trail Development README
-  in `assets/papertrail/`, from `STUDIO_ROWS`. That README links to them here,
-  so a rebuild updates it too.
+- Also builds the small icons of the Paper Trail Development pages in
+  `assets/papertrail/`, from `STUDIO`. The projects and info pages of that
+  profile link to them here, so a rebuild updates them too.
 - Most icons come from skillicons.dev or Simple Icons. Official logos that
   neither has are kept in `assets/icons/src/`, with the source of each one in
   a comment next to the function that draws it.
 
-Run it after changing `TECH` or a logo, then commit the files it writes.
+Run it after changing `TECH`, `STUDIO`, or a logo, then commit the files it writes.
