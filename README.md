@@ -6,7 +6,7 @@
 
 ### *"If it's a black box, I want to see inside it."*
 
-Hi, I'm Stiven, an **Electronics Engineering student** at the Polytechnic University of Tirana. I'm the kind of person who takes things apart to see how they work, and in software that means decompilers, emulators, and file formats nobody documented. I build the tools I wish existed, from disk utilities to reading and streaming apps, and I still write new software for a 2011 iPhone because I don't think old hardware is finished. I care about code that runs offline, feels native on every OS, and needs **no server and no account**. I like doing the hard part by hand, and I send fixes upstream to projects like Zed, Tauri, and Diesel.
+Hi, I'm Stiven, a **software developer** and Electronics Engineering student at the Polytechnic University of Tirana. I'm the kind of person who takes things apart to see how they work, and in software that means decompilers, emulators, and file formats nobody documented. I build the tools I wish existed, from disk utilities to reading and streaming apps, and I still write new apps for a 2011 iPhone. I care about code that runs offline, feels native on every OS, and needs **no server and no account**. I like doing the hard part by hand, and I send fixes upstream to projects like Zed, Tauri, and Diesel.
 
 <a href="mailto:stivenagostingjekaj@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" alt="Email"/>
