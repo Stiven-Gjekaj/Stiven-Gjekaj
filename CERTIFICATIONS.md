@@ -4,7 +4,7 @@
 
 [Profile](README.md) · [Projects](PROJECTS.md) · [Contributions](CONTRIBUTIONS.md) · **Certifications** · [Info](INFO.md)
 
-All 15 of my certifications. Each one links to its badge on [Credly](https://www.credly.com/users/stiven-gjekaj), where it can be verified.
+All 16 of my certifications. Each one links to its badge on [Credly](https://www.credly.com/users/stiven-gjekaj), where it can be verified.
 
 ## 🔩 RISC-V and Embedded
 
@@ -26,6 +26,7 @@ All 15 of my certifications. Each one links to its badge on [Credly](https://www
 - **[Instrument Fundamentals](https://www.credly.com/badges/a118cbc9-b71b-4179-b3a0-f94bd09283c8)** · Oscilloscopes, multimeters, and more · `National Instruments` `Foundational`
 - **[AC Signals](https://www.credly.com/badges/eaf94006-476e-4b46-a740-89502ceecd61)** · Time and frequency analysis, bandwidth, and noise · `National Instruments` `Foundational`
 - **[DC Signals](https://www.credly.com/badges/cfdbeb72-ce44-4d84-a3e9-735481dd3492)** · Precise low-level signals, from cabling to noise · `National Instruments` `Foundational`
+- **[LabVIEW Environment](https://www.credly.com/badges/0aafd783-7bfc-4bbe-87fe-0331d4cc62d4)** · Running programs and testing hardware · `National Instruments` `Foundational`
 
 ## 💻 Software and Security
 
