@@ -55,6 +55,9 @@ TECH = [
     "dart", "flutter", "vue", "cs",
 ]
 
+# The issuer icons on the lines of CERTIFICATIONS.md, also in assets/tech/.
+ISSUERS = ["linuxfoundation", "ni", "cisco", "mongodb"]
+
 DARK = "#242938"  # the dark tile colour skillicons uses
 
 
@@ -213,6 +216,13 @@ def melonloader():
     return tile("#FFFFFF", embedded("melonloader-icon.png", "png", 28, 28, 200))
 
 
+def ni():
+    # The mark NI uses on its own GitHub account (github.com/ni), clipped to the tile shape.
+    return ('<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">'
+            '<defs><clipPath id="ni-tile"><rect width="256" height="256" rx="60"/></clipPath></defs>'
+            f'{embedded("ni-mark.png", "png", 0, 0, 256, clip="ni-tile")}</svg>')
+
+
 def sadconsole():
     # SadConsole's own package icon (from the SadConsole repository), clipped to the tile shape.
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">'
@@ -322,6 +332,9 @@ CUSTOM = {
     "minecraft": minecraft,
     "fabric": fabric,
     "sadconsole": sadconsole,
+    "ni": ni,
+    "linuxfoundation": lambda: glyph_tile("linuxfoundation", "#003778"),
+    "cisco": lambda: glyph_tile("cisco", "#049FD9"),
     "melonloader": melonloader,
     "android": android,
     "swiftui": swiftui,
@@ -474,7 +487,7 @@ if __name__ == "__main__":
     icons.mkdir(parents=True, exist_ok=True)
     singles = [(icons / f"{key}.svg", make) for key, make in HEADER.items()]
     TECH_OUT.mkdir(parents=True, exist_ok=True)
-    singles += [(TECH_OUT / f"{name}.svg", lambda name=name: tile_of(name)) for name in TECH]
+    singles += [(TECH_OUT / f"{name}.svg", lambda name=name: tile_of(name)) for name in TECH + ISSUERS]
     singles += [(STUDIO_OUT / f"{name}.svg", lambda name=name: tile_of(name)) for name in STUDIO]
     for path, make in singles:
         body = make()

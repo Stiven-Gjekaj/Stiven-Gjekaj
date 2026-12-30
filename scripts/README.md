@@ -44,6 +44,8 @@ python3 scripts/build_stack.py
   `assets/icons/`.
 - `TECH` lists the icons on the lines of `PROJECTS.md`, `CONTRIBUTIONS.md`, and
   `INFO.md`. Tech with no logo stays a text tag on the line.
+- `ISSUERS` lists the issuer icons on the lines of `CERTIFICATIONS.md`. They go
+  in `assets/tech/` too.
 - A name in `TECH` is a [skillicons.dev](https://skillicons.dev) id, or a key
   of `CUSTOM` further down. For an icon skillicons does not have, add it to
   `CUSTOM` first: `glyph_tile` draws one from its Simple Icons name. A name in
@@ -60,4 +62,4 @@ python3 scripts/build_stack.py
   neither has are kept in `assets/icons/src/`, with the source of each one in
   a comment next to the function that draws it.
 
-Run it after changing `TECH`, `STUDIO`, `STUDIO_ROWS`, or a logo, then commit the files it writes.
+Run it after changing `TECH`, `ISSUERS`, `STUDIO`, `STUDIO_ROWS`, or a logo, then commit the files it writes.
