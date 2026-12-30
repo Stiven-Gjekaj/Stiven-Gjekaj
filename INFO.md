@@ -4,15 +4,15 @@
 
 [Profile](README.md) · [Projects](PROJECTS.md) · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · **Info**
 
-I'm Stiven Gjekaj, an Electronics Engineering student at the Polytechnic University of Tirana (UPT).
+I'm Stiven Gjekaj, a software developer and Electronics Engineering student at the Polytechnic University of Tirana (UPT).
 
 ## 👋 About Me
 
-- **What I build** · Disk and file utilities, decompilers, emulators, streaming and reading apps, and apps that keep old hardware useful
+- **What I build** · Disk and file utilities, decompilers, emulators, streaming and reading apps, and tools for the browser
 - **How I build it** · Offline first, one build for every OS, and no server or account unless the job needs one
 - **What I use most** · Rust, with Slint for desktop apps and WebAssembly for the browser · <img src="assets/tech/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/>&nbsp;<img src="assets/tech/slint.svg" height="20" align="absmiddle" alt="Slint" title="Slint"/>&nbsp;<img src="assets/tech/wgpu.svg" height="20" align="absmiddle" alt="wgpu" title="wgpu"/>&nbsp;<img src="assets/tech/wasm.svg" height="20" align="absmiddle" alt="WebAssembly" title="WebAssembly"/>
 - **What I also use** · Swift and Kotlin for phones, TypeScript and Python for the rest · <img src="assets/tech/swift.svg" height="20" align="absmiddle" alt="Swift" title="Swift"/>&nbsp;<img src="assets/tech/swiftui.svg" height="20" align="absmiddle" alt="SwiftUI" title="SwiftUI"/>&nbsp;<img src="assets/tech/objc.svg" height="20" align="absmiddle" alt="Objective-C" title="Objective-C"/>&nbsp;<img src="assets/tech/kotlin.svg" height="20" align="absmiddle" alt="Kotlin" title="Kotlin"/>&nbsp;<img src="assets/tech/compose.svg" height="20" align="absmiddle" alt="Compose" title="Compose"/>&nbsp;<img src="assets/tech/ts.svg" height="20" align="absmiddle" alt="TypeScript" title="TypeScript"/>&nbsp;<img src="assets/tech/react.svg" height="20" align="absmiddle" alt="React" title="React"/>&nbsp;<img src="assets/tech/python.svg" height="20" align="absmiddle" alt="Python" title="Python"/>
-- **What I like** · File formats nobody documented, hardware everyone gave up on, and code that feels native on every platform
+- **What I like** · File formats nobody documented, old programs everyone gave up on, and code that feels native on every platform
 
 ## 🏢 Organizations
 
