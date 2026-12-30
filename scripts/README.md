@@ -42,8 +42,8 @@ python3 scripts/build_stack.py
 
 - Builds the small tech icons in `assets/tech/` and the header icons in
   `assets/icons/`.
-- `TECH` lists the icons on the lines of `PROJECTS.md` and `INFO.md`. Tech with
-  no logo stays a text tag on the line.
+- `TECH` lists the icons on the lines of `PROJECTS.md`, `CONTRIBUTIONS.md`, and
+  `INFO.md`. Tech with no logo stays a text tag on the line.
 - A name in `TECH` is a [skillicons.dev](https://skillicons.dev) id, or a key
   of `CUSTOM` further down. For an icon skillicons does not have, add it to
   `CUSTOM` first: `glyph_tile` draws one from its Simple Icons name. A name in

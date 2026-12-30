@@ -43,8 +43,8 @@ STUDIO = [
     "cs", "c", "objc", "java", "rust", "ts",
 ]
 
-# The small icons on the lines of PROJECTS.md and INFO.md, one file each in
-# assets/tech/. Names are skillicons ids, or one of the custom tiles defined
+# The small icons on the lines of PROJECTS.md, CONTRIBUTIONS.md, and INFO.md,
+# one file each in assets/tech/. Names are skillicons ids, or one of the custom tiles defined
 # further down.
 TECH_OUT = ASSETS / "tech"
 TECH = [
@@ -52,7 +52,7 @@ TECH = [
     "swift", "swiftui", "kotlin", "compose", "python", "astro", "react", "vite",
     "tailwind", "go", "vlc", "ffmpeg", "objc", "bash", "onnx", "whisper",
     "docker", "qt", "electron", "cpp", "postgres", "prometheus",
-    "dart", "flutter",
+    "dart", "flutter", "vue", "cs",
 ]
 
 DARK = "#242938"  # the dark tile colour skillicons uses
