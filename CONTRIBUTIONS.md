@@ -60,5 +60,7 @@ My own tools, added to the [Windows Package Manager](https://github.com/microsof
 - **Burnout** · [#441640](https://github.com/microsoft/winget-pkgs/pull/441640) · [#477196](https://github.com/microsoft/winget-pkgs/pull/477196) · [#479780](https://github.com/microsoft/winget-pkgs/pull/479780)
 - **Burnout desktop app** · [#479731](https://github.com/microsoft/winget-pkgs/pull/479731)
 - **AllTheTools** · [#454744](https://github.com/microsoft/winget-pkgs/pull/454744)
+- **OnyxDiskInfo** · [#479787](https://github.com/microsoft/winget-pkgs/pull/479787)
+- **HotDogStand** · [#479732](https://github.com/microsoft/winget-pkgs/pull/479732)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:000000&height=120&section=footer)
