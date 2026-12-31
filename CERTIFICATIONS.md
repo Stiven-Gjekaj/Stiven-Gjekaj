@@ -4,11 +4,12 @@
 
 [Profile](README.md) · [Projects](PROJECTS.md) · [Contributions](CONTRIBUTIONS.md) · **Certifications** · [Info](INFO.md)
 
-All 16 of my certifications. Each one links to its badge on [Credly](https://www.credly.com/users/stiven-gjekaj), where it can be verified.
+All 17 of my certifications. Each one links to its badge on [Credly](https://www.credly.com/users/stiven-gjekaj), where it can be verified.
 
 ## 💻 Software and Security
 
 - **[Getting Started with Rust](https://www.credly.com/badges/07f56f17-1706-48db-b5b8-fc716ea2dba3)** · The main features, and projects with Cargo · <img src="assets/tech/linuxfoundation.svg" height="20" align="absmiddle" alt="The Linux Foundation" title="The Linux Foundation"/> `LFEL1002` `Foundational`
+- **[Developing Secure Software](https://www.credly.com/badges/364c8741-6b65-409a-bf56-02a84d4251a2)** · Secure design, and handling vulnerabilities · <img src="assets/tech/linuxfoundation.svg" height="20" align="absmiddle" alt="The Linux Foundation" title="The Linux Foundation"/> `LFD121` `Foundational`
 - **[MongoDB Overview](https://www.credly.com/badges/b7050666-bbd3-4f62-81c8-28c1ffbf5cfe)** · The document model, schema design, scaling, and high availability · <img src="assets/tech/mongodb.svg" height="20" align="absmiddle" alt="MongoDB" title="MongoDB"/> `Foundational`
 - **[Cybersecurity Essentials](https://www.credly.com/badges/1a947d67-69e4-4082-8f22-2d59a9e9e8a2)** · Protecting information online, and handling a breach · <img src="assets/tech/linuxfoundation.svg" height="20" align="absmiddle" alt="The Linux Foundation" title="The Linux Foundation"/> `LFC108` `Foundational`
 
