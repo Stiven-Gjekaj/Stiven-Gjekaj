@@ -26,9 +26,6 @@ Hi, I'm Stiven, a **software developer** and Electronics Engineering student at 
 <a href="https://ko-fi.com/stivengjekaj">
 <img src="assets/icons/kofi.svg" alt="Ko-fi"/>
 </a>
-<a href="https://github.com/ZeroWarnings">
-<img src="assets/icons/zerowarnings.svg" alt="Zero Warnings"/>
-</a>
 
 </div>
 
