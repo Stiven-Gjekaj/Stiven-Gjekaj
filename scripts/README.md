@@ -25,8 +25,8 @@ python3 scripts/sync_versions.py
   edition and Soultale steps change nothing here until a book line comes back.
 
 Without a token, GitHub allows 60 API requests an hour, and each project line
-can take two. `PROJECTS.md` lists every project, so a run without a token can
-hit that limit. Set `GITHUB_TOKEN` before a run by hand to raise that limit:
+can take two. Several runs close together without a token can hit that limit.
+Set `GITHUB_TOKEN` before a run by hand to raise that limit:
 
 ```bash
 GITHUB_TOKEN=$(gh auth token) python3 scripts/sync_versions.py

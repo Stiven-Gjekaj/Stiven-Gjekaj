@@ -460,8 +460,14 @@ def papertrail():
         "<svg ", '<svg xmlns:xlink="http://www.w3.org/1999/xlink" ', 1)
 
 
+def zerowarnings():
+    # A temporary mark for the 0 Warnings organization, until it has a logo: a warning sign with a 0 in it.
+    return tile(DARK, '<path d="M128 52 212 198H44Z" fill="none" stroke="#25C3F5" stroke-width="18" stroke-linejoin="round"/>'
+                      '<ellipse cx="128" cy="148" rx="16" ry="25" fill="none" stroke="#fff" stroke-width="13"/>')
+
+
 # The header icons, and the Cydia and SideStore icons, which no page shows now.
-HEADER = {"credly": credly, "papertrail": papertrail, "kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
+HEADER = {"credly": credly, "papertrail": papertrail, "zerowarnings": zerowarnings, "kofi": kofi, "cydia": cydia, "sidestore": sidestore, "upwork": upwork, "fiverr": fiverr}  # youtube() is kept above if you want it back
 
 
 def tile_of(name):

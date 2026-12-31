@@ -26,6 +26,9 @@ Hi, I'm Stiven, a **software developer** and Electronics Engineering student at 
 <a href="https://ko-fi.com/stivengjekaj">
 <img src="assets/icons/kofi.svg" alt="Ko-fi"/>
 </a>
+<a href="https://github.com/ZeroWarnings">
+<img src="assets/icons/zerowarnings.svg" alt="0 Warnings"/>
+</a>
 <a href="https://github.com/ThePaperTrailTeam">
 <img src="assets/icons/papertrail.svg" alt="Paper Trail Development"/>
 </a>
@@ -34,7 +37,7 @@ Hi, I'm Stiven, a **software developer** and Electronics Engineering student at 
 
 ## 🧭 Explore
 
-- **[Projects](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/PROJECTS.md)** · My own apps and tools, and where to get them
+- **[Projects](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/PROJECTS.md)** · My best apps and tools, and where to find the rest
 - **[Contributions](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/CONTRIBUTIONS.md)** · My work on other people's open source projects
 - **[Certifications](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/CERTIFICATIONS.md)** · What I've studied, with a badge for each
 - **[Info](https://github.com/Stiven-Gjekaj/Stiven-Gjekaj/blob/main/INFO.md)** · More about me, my links, and my tech stack
