@@ -11,7 +11,9 @@ python3 scripts/sync_versions.py
 
 - Works on `PROJECTS.md`.
 - Sets the version tag at the end of each project line to that project's
-  latest GitHub release. Projects owned by someone else are skipped.
+  latest GitHub release.
+- Reads the owner of each project from its link, so projects can be on
+  different accounts or organizations.
 - Writes `vX.Y` when the patch is 0, and the full tag otherwise. A tag that
   is already shown in full stays in full.
 - Uses a pre-release, such as `v0.4-alpha`, only while a project has no full

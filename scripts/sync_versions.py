@@ -1,5 +1,8 @@
 """Sync the version tags in PROJECTS.md with each project's latest GitHub release.
 
+The owner of each repository comes from the link of its line, so projects can
+be on different accounts or organizations.
+
 A project line ends with its version, such as `v1.2`. The tag is vX.Y when the
 patch is 0, and the full tag otherwise. A tag that is already shown in full,
 such as `v1.1.0`, stays in full. A pre-release keeps its label, such as
@@ -29,9 +32,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FILES = [ROOT / "PROJECTS.md"]
-OWNER = "Stiven-Gjekaj"
 
-LINE = re.compile(rf"^- \*\*.*?\[(?P<name>[^\]]+)\]\(https://github\.com/{OWNER}/(?P<slug>[^)/]+)\)\*\*.*$")
+# The link of a line gives the repository with its owner, so a project can be on
+# any account or organization.
+LINE = re.compile(r"^- \*\*.*?\[(?P<name>[^\]]+)\]\(https://github\.com/(?P<repo>[^)/]+/[^)/]+)\)\*\*.*$")
 TAG = re.compile(r" `(v\d+(?:\.\d+)*(?:-[0-9A-Za-z.]+)?)`$")
 VERSION = re.compile(r"^v?(\d+(?:\.\d+)*)(-[0-9A-Za-z.]+)?$")
 EDITION_RELEASE = re.compile(r"^edition-(\d+)$")
@@ -40,7 +44,7 @@ EDITION_TAG = re.compile(r" `(Edition \d+)`$")
 
 def api(path):
     """The parsed JSON of a GitHub API path, or None on a 404."""
-    req = urllib.request.Request(f"https://api.github.com/repos/{OWNER}/{path}",
+    req = urllib.request.Request(f"https://api.github.com/repos/{path}",
                                  headers={"Accept": "application/vnd.github+json", "User-Agent": "sync_versions"})
     if os.environ.get("GITHUB_TOKEN"):
         req.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
@@ -59,14 +63,14 @@ def api(path):
         time.sleep(2 * (attempt + 1))
 
 
-def latest(slug):
-    """The tag of the latest full release, else of the newest pre-release, or None."""
-    release = api(f"{slug}/releases/latest")
+def latest(repo):
+    """The tag of the latest full release of `owner/name`, else of its newest pre-release, or None."""
+    release = api(f"{repo}/releases/latest")
     if release:
         return release["tag_name"]
     # A token that can push to the repository also sees its draft releases, so
     # skip those: a draft is not out yet.
-    newest = [r for r in api(f"{slug}/releases?per_page=10") or [] if not r.get("draft")]
+    newest = [r for r in api(f"{repo}/releases?per_page=10") or [] if not r.get("draft")]
     return newest[0]["tag_name"] if newest else None
 
 
@@ -128,7 +132,7 @@ def sync(path):
         m = LINE.match(line)
         if not m:
             continue
-        release = latest(m["slug"])
+        release = latest(m["repo"])
         edition = EDITION_RELEASE.match(release or "")
         if edition:
             # A book released by edition, such as `edition-2`, is shown as `Edition 2`.
