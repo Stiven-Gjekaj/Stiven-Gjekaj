@@ -4,7 +4,7 @@
 
 [Profile](README.md) · **Projects** · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · [Info](INFO.md)
 
-My best 8 projects. The rest are at [0 Warnings](https://github.com/ZeroWarnings), and the games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
+My best 8 projects. The rest are at [Zero Warnings](https://github.com/ZeroWarnings), and the games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
 
 - **[Burnout](https://github.com/ZeroWarnings/burnout)** · Writes and verifies bootable USB drives, for Linux and Windows · <img src="assets/tech/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/>&nbsp;<img src="assets/tech/slint.svg" height="20" align="absmiddle" alt="Slint" title="Slint"/> `Assembly` `v3.4.2`
 - **[Asabunko](https://github.com/Stiven-Gjekaj/Asabunko)** · Calm manga, comic, and novel reader for iPhone and iPad, on [SideStore](https://stiven-gjekaj.github.io/sidestore-source/) · <img src="assets/tech/swift.svg" height="20" align="absmiddle" alt="Swift" title="Swift"/>&nbsp;<img src="assets/tech/swiftui.svg" height="20" align="absmiddle" alt="SwiftUI" title="SwiftUI"/> `v3.3.0`

@@ -461,7 +461,7 @@ def papertrail():
 
 
 def zerowarnings():
-    # A temporary mark for the 0 Warnings organization, until it has a logo: a warning sign with a 0 in it.
+    # A temporary mark for the Zero Warnings organization, until it has a logo: a warning sign with a 0 in it.
     return tile(DARK, '<path d="M128 52 212 198H44Z" fill="none" stroke="#25C3F5" stroke-width="18" stroke-linejoin="round"/>'
                       '<ellipse cx="128" cy="148" rx="16" ry="25" fill="none" stroke="#fff" stroke-width="13"/>')
 

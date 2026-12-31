@@ -27,7 +27,7 @@ Hi, I'm Stiven, a **software developer** and Electronics Engineering student at 
 <img src="assets/icons/kofi.svg" alt="Ko-fi"/>
 </a>
 <a href="https://github.com/ZeroWarnings">
-<img src="assets/icons/zerowarnings.svg" alt="0 Warnings"/>
+<img src="assets/icons/zerowarnings.svg" alt="Zero Warnings"/>
 </a>
 <a href="https://github.com/ThePaperTrailTeam">
 <img src="assets/icons/papertrail.svg" alt="Paper Trail Development"/>

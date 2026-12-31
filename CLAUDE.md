@@ -7,7 +7,7 @@
   The last two are full lists with no limit. `INFO.md` holds the details about
   me, the links, the organizations, and the tech stack.
 - When you add an entry, update the count at the top of its page.
-- `PROJECTS.md` lists only the best 8 projects. The rest are at the 0 Warnings
+- `PROJECTS.md` lists only the best 8 projects. The rest are at the Zero Warnings
   organization, https://github.com/ZeroWarnings. To add one, swap another out.
 - Keep every icon in `assets/tech/`, also when no page here shows it. The
   organization's pages load them from this repository.
