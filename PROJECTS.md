@@ -10,8 +10,6 @@ My best 8 projects. The rest are at [Zero Warnings](https://github.com/ZeroWarni
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ZeroWarnings/burnout"><img src="assets/projects/burnout.png" width="72" alt="Burnout"/></a>
-
 ### [Burnout](https://github.com/ZeroWarnings/burnout) `v3.4.2`
 
 Writes a bootable USB drive with the same two commands on Windows, macOS, and Linux. It works out what the image needs, builds real Windows installers, and verifies every write.
@@ -20,8 +18,6 @@ Writes a bootable USB drive with the same two commands on Windows, macOS, and Li
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://github.com/Stiven-Gjekaj/Asabunko"><img src="assets/projects/asabunko.png" width="72" alt="Asabunko"/></a>
 
 ### [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko) `v3.3.0`
 
@@ -34,8 +30,6 @@ A calm reader for manga, comics, and novels on iPhone and iPad. It opens your ow
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ZeroWarnings/hartwood"><img src="assets/projects/hartwood.png" width="72" alt="hartwood"/></a>
-
 ### [hartwood](https://github.com/ZeroWarnings/hartwood) `v1.0`
 
 A RISC-V emulator that boots Linux to a shell, in a terminal or a browser tab. It has no JIT and no unsafe code, and passes the official RV64GC tests. Try the [live demo](https://zerowarnings.github.io/hartwood/).
@@ -44,8 +38,6 @@ A RISC-V emulator that boots Linux to a shell, in a terminal or a browser tab. I
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://github.com/ZeroWarnings/DeForm6"><img src="assets/projects/deform6.png" width="72" alt="DeForm6"/></a>
 
 ### [DeForm6](https://github.com/ZeroWarnings/DeForm6) `v5.0.1`
 
@@ -58,8 +50,6 @@ Turns a compiled Visual Basic 6 program back into a project, with its forms, con
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ZeroWarnings/ZettaStream"><img src="assets/projects/zettastream.png" width="72" alt="ZettaStream"/></a>
-
 ### [ZettaStream](https://github.com/ZeroWarnings/ZettaStream) `v1.7.0`
 
 Movies, series, and live TV in one app for Android TV and phones. It searches all your Stremio addons at once, plays IPTV with a guide, and is made for a remote control.
@@ -68,8 +58,6 @@ Movies, series, and live TV in one app for Android TV and phones. It searches al
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://github.com/ZeroWarnings/chrysoberyl"><img src="assets/projects/chrysoberyl.png" width="72" alt="chrysoberyl"/></a>
 
 ### [chrysoberyl](https://github.com/ZeroWarnings/chrysoberyl) `v1.0`
 
@@ -82,8 +70,6 @@ A diff for images, video, PDF, SVG, and 3D meshes. It says what moved, changed c
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ZeroWarnings/IOloom"><img src="assets/projects/ioloom.png" width="72" alt="IOloom"/></a>
-
 ### [IOloom](https://github.com/ZeroWarnings/IOloom) `v1.5`
 
 Puts the electrical schematic and the PLC program of a machine in one project. Rename a signal in one and it changes in the other, then simulate it all with no hardware.
@@ -92,8 +78,6 @@ Puts the electrical schematic and the PLC program of a machine in one project. R
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://github.com/ZeroWarnings/Groovelet"><img src="assets/projects/groovelet.png" width="72" alt="Groovelet"/></a>
 
 ### [Groovelet](https://github.com/ZeroWarnings/Groovelet) `v1.0.3`
 
