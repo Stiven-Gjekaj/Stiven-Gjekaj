@@ -10,8 +10,9 @@
 - `PROJECTS.md` lists only the best 8 projects. The rest are at the Zero Warnings
   organization, https://github.com/ZeroWarnings. To add one, swap another out.
   Each is a card with a version, a short description, and its tech icons. Do not
-  put project logos on the cards. The `<dl><dd>` and `vspace` in a card make its
-  padding the same on all sides, so keep them.
+  put project logos on the cards. The `<dl><dd>` and
+  `assets/spacer.svg` in a card make its padding the same on all sides, so keep
+  them.
 - Keep every icon in `assets/tech/`, also when no page here shows it. The
   organization's pages load them from this repository.
 - Contributions stay in star order.
