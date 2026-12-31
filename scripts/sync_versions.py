@@ -34,8 +34,9 @@ ROOT = Path(__file__).resolve().parent.parent
 FILES = [ROOT / "PROJECTS.md"]
 
 # The link of a line gives the repository with its owner, so a project can be on
-# any account or organization.
-LINE = re.compile(r"^- \*\*.*?\[(?P<name>[^\]]+)\]\(https://github\.com/(?P<repo>[^)/]+/[^)/]+)\)\*\*.*$")
+# any account or organization. A line is a list entry, `- **[Name](link)** ...`, or
+# the heading of a card, `### [Name](link)`.
+LINE = re.compile(r"^(?:- \*\*.*?|### )\[(?P<name>[^\]]+)\]\(https://github\.com/(?P<repo>[^)/]+/[^)/]+)\)(?:\*\*.*|(?: `[^`]+`)?)$")
 TAG = re.compile(r" `(v\d+(?:\.\d+)*(?:-[0-9A-Za-z.]+)?)`$")
 VERSION = re.compile(r"^v?(\d+(?:\.\d+)*)(-[0-9A-Za-z.]+)?$")
 EDITION_RELEASE = re.compile(r"^edition-(\d+)$")

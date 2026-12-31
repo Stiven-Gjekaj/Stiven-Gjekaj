@@ -9,6 +9,8 @@
 - When you add an entry, update the count at the top of its page.
 - `PROJECTS.md` lists only the best 8 projects. The rest are at the Zero Warnings
   organization, https://github.com/ZeroWarnings. To add one, swap another out.
+  Each is a card with its logo from `assets/projects/`, a version, a short
+  description, and its tech icons.
 - Keep every icon in `assets/tech/`, also when no page here shows it. The
   organization's pages load them from this repository.
 - Contributions stay in star order.
