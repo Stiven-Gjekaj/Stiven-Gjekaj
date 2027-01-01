@@ -16,7 +16,7 @@ I'm Stiven Gjekaj, a software developer and Electronics Engineering student at t
 
 ## 🏢 Organizations
 
-- **[Zero Warnings](https://github.com/ZeroWarnings)** · Home of my open source apps and tools
+- **[Zero Warnings](https://github.com/ZeroWarnings)** · Founder of a place to build open source apps and tools together
 - **[Paper Trail Development](https://github.com/ThePaperTrailTeam)** · Founder and developer of an indie studio making games, mods, and stories
 - **[Code Charity](https://github.com/code-charity)** · Open-source collective building browser extensions and crowd-sourced web fixes for 850k+ users
 
