@@ -83,7 +83,7 @@ A diff for images, video, PDF, SVG, and 3D meshes. It names what moved, changed 
 <td width="50%" valign="top">
 <dl><dd>
 
-### [IOloom](https://github.com/ZeroWarnings/IOloom) `v1.5`
+### [IOloom](https://github.com/ZeroWarnings/IOloom) `v1.5.1`
 
 Puts the electrical schematic and the PLC program of a machine in one project. Rename a signal in one and it changes in the other, then simulate it all with no hardware.
 
