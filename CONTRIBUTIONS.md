@@ -62,5 +62,6 @@ My own tools, added to the [Windows Package Manager](https://github.com/microsof
 - **AllTheTools** · [#454744](https://github.com/microsoft/winget-pkgs/pull/454744)
 - **OnyxDiskInfo** · [#479787](https://github.com/microsoft/winget-pkgs/pull/479787)
 - **HotDogStand** · [#479732](https://github.com/microsoft/winget-pkgs/pull/479732)
+- **Verdikt** · [#503860](https://github.com/microsoft/winget-pkgs/pull/503860)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:000000&height=120&section=footer)
