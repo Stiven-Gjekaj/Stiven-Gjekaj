@@ -4,7 +4,7 @@
 
 [Profile](README.md) · **Projects** · [Contributions](CONTRIBUTIONS.md) · [Certifications](CERTIFICATIONS.md) · [Info](INFO.md)
 
-My best 8 projects. The rest are at [Zero Warnings](https://github.com/ZeroWarnings), and the games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
+My best 8 projects. The [full list](https://github.com/ZeroWarnings/.github/blob/main/profile/PROJECTS.md) is at Zero Warnings, and the games and mods I make with my studio are at [Paper Trail Development](https://github.com/ThePaperTrailTeam).
 
 <table>
 <tr>
@@ -22,7 +22,7 @@ Writes a bootable USB drive with the same two commands on Windows, macOS, and Li
 <td width="50%" valign="top">
 <dl><dd>
 
-### [Asabunko](https://github.com/Stiven-Gjekaj/Asabunko) `v3.3.0`
+### [Asabunko](https://github.com/ZeroWarnings/Asabunko) `v3.3.0`
 
 A calm reader for manga, comics, and novels on iPhone and iPad. It opens your own files and the community sources you add, and your books stay on your device. Get it on [SideStore](https://stiven-gjekaj.github.io/sidestore-source/).
 
